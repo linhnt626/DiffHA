@@ -1,7 +1,7 @@
 # DiffHA: a pre-specified audit of a differentiable hedge-algebra layer
 
 Code, decision records and frozen experiment summaries for the paper
-"Does a hedge-algebra front end help? A pre-specified empirical audit of a differentiable hedge-algebra layer in concept bottlenecks, neuro-fuzzy classifiers and conformal prediction"
+"Hedge-algebra structure versus ordering alone: a pre-specified audit of a differentiable layer"
 (T.-L. Nguyen, T.-D. Nguyen; under review).
 
 ## Layout
