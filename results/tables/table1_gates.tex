@@ -1,0 +1,29 @@
+% Tu dong sinh boi scripts/generate_paper1_artifacts.py — khong sua tay.
+\begin{table}[t]
+\centering\small
+\caption{Pre-specified gates (M1, M2, M3) and the post-hoc EXP-0019. Only P1 (nominal) and Q1 are met; every other criterion fails.}\label{tab:gates}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Gate & Criterion & Result & $p$ (Holm) & Met \\
+\midrule
+M1 & P1 OIS excess reduction vs Soft & 31.8\% & $<10^{-3}$ & \checkmark \\
+ & P2 acc. DiffHA$-$Soft & -0.296 & 1.000 & $\times$ \\
+ & P3 vs UB / Hard & +0.001 / -0.274 & 1.000 & $\times$ \\
+\midrule
+M2 & Q1 HA non-inferior to Gauss (margin 1.5 pt) & -0.19 pt & 0.003 & \checkmark \\
+ & Q2 HA over Ord2 (acc. / noise drop) & -0.02 / +0.19 pt & 0.262 & $\times$ \\
+ & Q3 HA more noise-robust than Gauss & -0.65 pt & 0.862 & $\times$ \\
+\midrule
+EXP-0019 & R1 \texttt{ha\_gauss} over HA (noisy) & -2.64 pt & 1.000 & $\times$ \\
+ & R2 \texttt{ha\_gauss} over \texttt{ord2\_gauss} & +0.91 pt & 0.111 & $\times$ \\
+ & R3 non-inferior to free Gauss (margin 1.5 pt) & -3.48 pt & 1.000 & $\times$ \\
+\midrule
+M3 & G1 HAR: AUROC $F_{HA}$ vs $F_{Ord2}$ & +0.006 [-0.008, +0.021] & CI 95\% & $\times$ \\
+ & G2 HAR, $\alpha=0.2$: set size vs LAC / vs Ord2 & +0.00 / -0.03 & CI 95\% & $\times$ \\
+ & G1 Mice: AUROC $F_{HA}$ vs $F_{Ord2}$ & -0.022 [-0.059, +0.013] & CI 95\% & $\times$ \\
+ & G2 Mice, $\alpha=0.1$: set size vs LAC / vs Ord2 & +1.21 / +0.15 & CI 95\% & $\times$ \\
+ & G2 Mice, $\alpha=0.2$: set size vs LAC / vs Ord2 & +0.97 / +0.12 & CI 95\% & $\times$ \\
+\bottomrule
+\end{tabular}}
+\end{table}

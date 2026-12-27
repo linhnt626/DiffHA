@@ -1,0 +1,35 @@
+#!/bin/bash
+# Mẫu job DiffHA trên TNUT HPC (shared GPU). Submit bằng user thường, KHÔNG bằng root:
+#   qsub -v SCRIPT=scripts/train_cbm.py,CONFIG=configs/x.yaml,DATA=/gpfs0/.../features.tar scripts/hpc/job_template.pbs
+#PBS -N diffha
+#PBS -q sharedgpu
+#PBS -l select=1:ncpus=6:gpu_slots=1:mem=32gb
+#PBS -l walltime=9999:00:00
+#PBS -k oe
+#PBS -j oe
+
+set -euo pipefail
+cd "$PBS_O_WORKDIR"
+ENV_PY="${ENV_PY:-/gpfs0/envs/dl_train_v1/bin/python}"
+: "${SCRIPT:?}" "${CONFIG:?}"
+
+# Stage file dữ liệu lên NVMe của node; lỗi thì đọc từ nguồn gốc.
+DATA_PATH="${DATA:-}"
+if [[ -n "$DATA_PATH" ]]; then
+  STAGE_DIR="/scratch/$USER/diffha"
+  dst="$STAGE_DIR/$(basename "$DATA_PATH")"
+  if mkdir -p "$STAGE_DIR" && (
+        flock 9
+        size=$(stat -c %s "$DATA_PATH")
+        [[ -f "$dst" && $(stat -c %s "$dst") == "$size" ]] && exit 0
+        tmp="$dst.tmp.$$"
+        trap 'rm -f "$tmp"' EXIT
+        cp "$DATA_PATH" "$tmp" && [[ $(stat -c %s "$tmp") == "$size" ]] && mv "$tmp" "$dst"
+     ) 9>"$STAGE_DIR/.lock"; then
+    DATA_PATH="$dst"
+  else
+    echo "WARN: stage thất bại, đọc trực tiếp từ $DATA" >&2
+  fi
+fi
+
+"$ENV_PY" "$SCRIPT" --config "$CONFIG" ${DATA_PATH:+--data "$DATA_PATH"}

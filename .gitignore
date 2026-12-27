@@ -1,0 +1,41 @@
+# dữ liệu & tệp lớn — lưu trên GPFS, ghi đường dẫn vào exp.yaml: storage
+data/raw/*
+data/interim/*
+data/processed/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+experiments/*/runs/*/ckpt/
+artifacts/*
+!artifacts/.gitkeep
+*.pt
+*.safetensors
+*.bin
+*.pth
+*.ckpt
+*.npz
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# LaTeX build
+paper/draft/*.aux
+paper/draft/*.log
+paper/draft/*.out
+paper/draft/*.bbl
+paper/draft/*.blg
+paper/draft/*.synctex.gz
+paper/draft/*.fls
+paper/draft/*.fdb_latexmk
+data/external/*
+# LaTeX build của từng bài (paper/n1..n3/draft)
+paper/*/draft/*.aux
+paper/*/draft/*.log
+paper/*/draft/*.out
+paper/*/draft/*.bbl
+paper/*/draft/*.blg
+paper/*/draft/*.spl
+paper/*/draft/*.synctex.gz
+paper/*/draft/*.fls
+paper/*/draft/*.fdb_latexmk
+paper/*/draft/main.pdf

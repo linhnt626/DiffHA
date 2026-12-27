@@ -1,0 +1,6 @@
+rules=400 tau=1.0 lr=0.0004: val 0.965 active_per_img 5.8 distinct_top_rules 50
+rules=400 tau=0.5 lr=0.001: val 0.980 active_per_img 3.9 distinct_top_rules 58
+rules=400 tau=1.0 lr=0.01: val 1.000 active_per_img 5.5 distinct_top_rules 45
+rules=400 tau=0.1 lr=0.01: val 0.856 active_per_img 3.5 distinct_top_rules 27
+rules=400 tau=0.02 lr=0.01: val 0.300 active_per_img 1.6 distinct_top_rules 12
+rules=1000 tau=0.05 lr=0.01: val 0.661 active_per_img 2.3 distinct_top_rules 18

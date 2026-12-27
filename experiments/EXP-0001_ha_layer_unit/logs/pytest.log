@@ -1,0 +1,14 @@
+........................................................................ [ 94%]
+....                                                                     [100%]
+=============================== warnings summary ===============================
+tests/test_leakage.py::test_niche_impurity_detects_distributed_information
+tests/test_leakage.py::test_niche_impurity_detects_distributed_information
+tests/test_leakage.py::test_scores_do_not_depend_on_the_scale_of_a_lossless_representation
+tests/test_leakage.py::test_scores_do_not_depend_on_the_scale_of_a_lossless_representation
+  /home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (200) reached and the optimization hasn't converged yet.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+76 passed, 4 warnings in 76.81s (0:01:16)
+
+--- stderr ---

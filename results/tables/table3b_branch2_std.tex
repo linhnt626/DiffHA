@@ -1,0 +1,24 @@
+% Tu dong sinh boi scripts/generate_paper1_artifacts.py — khong sua tay.
+\begin{table}[t]
+\centering\small
+\caption{Branch 2: standard deviation of clean test accuracy over the 15 runs (5 folds $\times$ 3 seeds) of each dataset. Differences between methods in Table~\ref{tab:b2} are mostly smaller than this spread; the audit's tests therefore use per-dataset means over ten datasets.}\label{tab:b2std}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Dataset & HA & Ord2 & Gauss \\
+\midrule
+wdbc & 0.023 & 0.025 & 0.025 \\
+diabetes & 0.028 & 0.024 & 0.031 \\
+segment & 0.007 & 0.007 & 0.010 \\
+page\_blocks & 0.005 & 0.006 & 0.006 \\
+waveform\_5000 & 0.010 & 0.009 & 0.010 \\
+spambase & 0.007 & 0.007 & 0.007 \\
+wall\_robot\_navigation & 0.003 & 0.003 & 0.003 \\
+satimage & 0.006 & 0.005 & 0.007 \\
+pendigits & 0.003 & 0.003 & 0.002 \\
+magictelescope & 0.005 & 0.004 & 0.005 \\
+\midrule
+Mean & 0.010 & 0.009 & 0.011 \\
+\bottomrule
+\end{tabular}}
+\end{table}

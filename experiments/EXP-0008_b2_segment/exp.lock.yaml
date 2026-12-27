@@ -1,0 +1,22 @@
+files:
+  exp.yaml: 75985bde3a619ace3b3934b5e90a0bc3dffa9abdcfdd4023bfa89e08cce20a94
+  runs/b2_segment_main/config.snapshot.yaml: d7864bd1b380a4c58d0e1d601787e67e2935d6980898f49bbebc537ba7728b11
+  runs/b2_segment_main/results.json: 2fe0fcfb52610794a304f7f5ecf6d6d5dffd93e74c8ea2a39b19adcec7bf331f
+  runs/b2_segment_main/run_meta.json: ae8a67d3bbbb93d8ab330c9ded24febb6f5e6dd6c6fcc76dc3b25c1efd3965a4
+  runs/b2_segment_main/tasks/s0_f0.json: 90e691240018ea8933e9a98d312eafb164711c0785b590aa67b870edaad2d5cf
+  runs/b2_segment_main/tasks/s0_f1.json: 93bc19b0563fa4e2dbeaf7ed6961c0ff003e13f4329473518be0a1d22b9c4b2e
+  runs/b2_segment_main/tasks/s0_f2.json: 6b9d6becd3a8e5bdd664a5656c43eaa175a340d141ed9c1312047a5a2b444545
+  runs/b2_segment_main/tasks/s0_f3.json: 3ed475b88afb94d40f6db0f1710f6e2344883a7dbc254837479461ee770b9a4d
+  runs/b2_segment_main/tasks/s0_f4.json: 77d2b5bb4438855913ef35dc141b5d714acf0d834b4a73e8d6fbea1fbcf4a743
+  runs/b2_segment_main/tasks/s1_f0.json: cf268c21a766899bb5d2a5b2d48aff21bea95701ebbce6fdfc70cfd1841e3284
+  runs/b2_segment_main/tasks/s1_f1.json: 6364e8b035d93d96ad3e3223d75cf10357754c612aa79416db69277c71d5b3a5
+  runs/b2_segment_main/tasks/s1_f2.json: 7241da1196cff0a4382ae5e3e71e37142036811367de6394294e847e33ecf9c2
+  runs/b2_segment_main/tasks/s1_f3.json: a61ad819b2058aece4da593b296831cde818866074a53f41f8dd758ae816b2e0
+  runs/b2_segment_main/tasks/s1_f4.json: ac3f311afe39ce2ba8d2447e940057ec487cefac6b868e297d49501efa11d816
+  runs/b2_segment_main/tasks/s2_f0.json: 34d3fee402ddd0cd80d8dcfd27e24b9f9e560a34f5546ff7cba4fd472ee14dd2
+  runs/b2_segment_main/tasks/s2_f1.json: b221de18e8574ec1d7f3deaf98b62a9d1946c7827667c6603bcfc620d71bb150
+  runs/b2_segment_main/tasks/s2_f2.json: 9709fcb53bfc34fadc22edf150d8078c20e6f68c954162ed1ea5c72ef6b22636
+  runs/b2_segment_main/tasks/s2_f3.json: f11ad4b8f960e5b6cb3a9a831c73eaac9f3aa6dabdc4c31f48ef5f13a6c81192
+  runs/b2_segment_main/tasks/s2_f4.json: b73ffbce4cf2a37e87a9cffda31408a95db9006aa911113528ea5adcdc28dca4
+  summary/experiment_summary.json: 0a3acd03ea2204c53c0689110c7f10d701b9b737378b3055e9b8ed5a85177213
+frozen_on: '2026-12-25'

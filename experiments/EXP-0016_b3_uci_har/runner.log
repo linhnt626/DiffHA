@@ -1,0 +1,7 @@
+[Parallel(n_jobs=14)]: Using backend LokyBackend with 14 concurrent workers.
+[Parallel(n_jobs=14)]: Done   3 out of  20 | elapsed: 39.4min remaining: 223.0min
+[Parallel(n_jobs=14)]: Done   8 out of  20 | elapsed: 59.6min remaining: 89.5min
+[Parallel(n_jobs=14)]: Done  13 out of  20 | elapsed: 65.0min remaining: 35.0min
+[Parallel(n_jobs=14)]: Done  18 out of  20 | elapsed: 77.9min remaining:  8.7min
+[Parallel(n_jobs=14)]: Done  20 out of  20 | elapsed: 84.1min finished
+b3_uci_har: 20 splits, 5047s

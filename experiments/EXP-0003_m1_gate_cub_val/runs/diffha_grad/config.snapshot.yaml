@@ -1,0 +1,17 @@
+# assembled after the run from the fingerprint and hparams stored in seed0_val.npz
+run: diffha_grad
+fingerprint:
+  trials: 20
+  max_epochs: 200
+  leakage: true
+  code: 2b2208f8486c3c4155534365e39df634048cee32cb4f9187d48e2aa2944b6f60
+  data:
+  - a15586b83e70540ba3cc03365b96d1fd15af53de0a574d848c9ecbeaa2cc6049
+  - 53d1d7266c6b86f608d5968c02d4f9a92cd4003c91cab8881520d91a4efd241f
+hparams:
+  lr: 0.00039572388640922885
+  lambda_c: 0.487505491116247
+  lambda_ac: 0.1
+  lambda_sp: 0.0
+  n_rules: 400
+  tau: 1.0

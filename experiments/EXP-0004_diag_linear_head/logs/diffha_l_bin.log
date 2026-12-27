@@ -1,0 +1,55 @@
+trial 0: {'accuracy': 0.5996663570404053, 'concept_accuracy': 0.6780049204826355, 'best_epoch': 11}
+trial 1: {'accuracy': 0.5446205139160156, 'concept_accuracy': 0.9028545022010803, 'best_epoch': 16}
+trial 2: {'accuracy': 0.5487906336784363, 'concept_accuracy': 0.9029672145843506, 'best_epoch': 57}
+trial 3: {'accuracy': 0.6013344526290894, 'concept_accuracy': 0.5319673418998718, 'best_epoch': 15}
+trial 4: {'accuracy': 0.553794801235199, 'concept_accuracy': 0.8675247430801392, 'best_epoch': 40}
+trial 5: {'accuracy': 0.6230191588401794, 'concept_accuracy': 0.5339584946632385, 'best_epoch': 120}
+trial 6: {'accuracy': 0.5838198661804199, 'concept_accuracy': 0.8426691889762878, 'best_epoch': 23}
+trial 7: {'accuracy': 0.5454545617103577, 'concept_accuracy': 0.8990750312805176, 'best_epoch': 22}
+trial 8: {'accuracy': 0.547956645488739, 'concept_accuracy': 0.8997061848640442, 'best_epoch': 181}
+trial 9: {'accuracy': 0.5496246814727783, 'concept_accuracy': 0.9024863243103027, 'best_epoch': 69}
+trial 10: {'accuracy': 0.5921601057052612, 'concept_accuracy': 0.753826379776001, 'best_epoch': 10}
+trial 11: {'accuracy': 0.5454545617103577, 'concept_accuracy': 0.9016297459602356, 'best_epoch': 81}
+trial 12: {'accuracy': 0.5287739634513855, 'concept_accuracy': 0.8993304967880249, 'best_epoch': 194}
+trial 13: {'accuracy': 0.5929941534996033, 'concept_accuracy': 0.5613161325454712, 'best_epoch': 22}
+trial 14: {'accuracy': 0.5529608130455017, 'concept_accuracy': 0.9014644622802734, 'best_epoch': 60}
+trial 15: {'accuracy': 0.6146789193153381, 'concept_accuracy': 0.5927988290786743, 'best_epoch': 52}
+trial 16: {'accuracy': 0.5504587292671204, 'concept_accuracy': 0.8987895250320435, 'best_epoch': 95}
+trial 17: {'accuracy': 0.6171810030937195, 'concept_accuracy': 0.5325759649276733, 'best_epoch': 29}
+trial 18: {'accuracy': 0.5429524779319763, 'concept_accuracy': 0.9011713862419128, 'best_epoch': 65}
+trial 19: {'accuracy': 0.547122597694397, 'concept_accuracy': 0.9025614261627197, 'best_epoch': 38}
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+seed 0: {'accuracy': 0.5529608130455017, 'concept_accuracy': 0.9014644622802734, 'nis_oracle': 0.8319269562370327, 'ois_oracle': 0.0, 'ois_head': 0.11368117381254815, 'nis_head': 0.7337111868178989, 'ois_scalar': 0.1145140862404976, 'nis_scalar': 0.7761768602250892, 'macro_f1': 0.5389204267954268}
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+seed 1: {'accuracy': 0.547122597694397, 'concept_accuracy': 0.9018401503562927, 'nis_oracle': 0.837460788372599, 'ois_oracle': 0.0, 'ois_head': 0.1114027233849332, 'nis_head': 0.7644624042271386, 'ois_scalar': 0.11244325388745205, 'nis_scalar': 0.797321300060084, 'macro_f1': 0.5342511595694056}
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+seed 2: {'accuracy': 0.5496246814727783, 'concept_accuracy': 0.9023736119270325, 'nis_oracle': 0.8311637348576063, 'ois_oracle': 0.0, 'ois_head': 0.10503061878122918, 'nis_head': 0.7476183078493613, 'ois_scalar': 0.10626489500286776, 'nis_scalar': 0.7832436265097271, 'macro_f1': 0.5357705762122742}
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+seed 3: {'accuracy': 0.5437864661216736, 'concept_accuracy': 0.9013442397117615, 'nis_oracle': 0.8434023835205242, 'ois_oracle': 0.0, 'ois_head': 0.11376713683620242, 'nis_head': 0.731969622318069, 'ois_scalar': 0.1146096432754423, 'nis_scalar': 0.791378417295731, 'macro_f1': 0.52701792243704}
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/home/linhnt/miniconda3/envs/ARC_torch/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.
+  warnings.warn(
+seed 4: {'accuracy': 0.5529608130455017, 'concept_accuracy': 0.9022233486175537, 'nis_oracle': 0.8421624486930751, 'ois_oracle': 0.0, 'ois_head': 0.1052715378518134, 'nis_head': 0.7401882397804148, 'ois_scalar': 0.10644655202395074, 'nis_scalar': 0.7857155295453404, 'macro_f1': 0.5375209434920534}

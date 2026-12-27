@@ -1,0 +1,14 @@
+{
+  "run": "diffha_l_bin",
+  "eval": "val",
+  "fingerprint": {
+    "trials": 20,
+    "max_epochs": 200,
+    "leakage": true,
+    "code": "88b7183e9cb4122c3885a8afc7b93d9b375061d16b1a35f3f7cc03fa6d14510c",
+    "data": [
+      "a15586b83e70540ba3cc03365b96d1fd15af53de0a574d848c9ecbeaa2cc6049",
+      "53d1d7266c6b86f608d5968c02d4f9a92cd4003c91cab8881520d91a4efd241f"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+id: "EXP-0022"
+title: "b2_equivalence_sensitivity"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-27"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "HA và Ord2 có tương đương trong ±0.5 điểm không; (θ,α) học được rời khởi tạo bao xa; Ord2 xấp xỉ HA ra sao; audit có đủ nhạy (control dương)?"                        # câu hỏi cụ thể thí nghiệm trả lời
+falsification: "Xem docs/design/stage9_exp0022_equivalence_sensitivity.md mục 2 (ADR-0021): B trượt thì không khẳng định tương đương; C không nhạy thì ghi hạn chế."                   # kết quả nào bác bỏ giả thuyết
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [b2_wdbc, b2_diabetes, b2_segment, b2_page_blocks, b2_waveform_5000, b2_spambase, b2_wall_robot_navigation, b2_satimage, b2_pendigits, b2_magictelescope, synth_b2]                      # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0022.sh"                    # vd scripts/train.py --config ...
+compute:
+  where: "local CPU (40 core)"                         # local | hpc
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: "TOST HA vs Ord2 (biên 0.5 điểm, sạch và nhiễu 0.1) và control dương C1/C2; Holm 4"
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0022
+conclusion: "TOST ±0.5 điểm: HA≈Ord2 trên 10 tập (sạch p Holm 0.004; nhiễu 0.029). Mốc học dịch chuyển trung vị 0.062; Ord2 xấp xỉ mốc HA RMS 0.018 (<0.02, null một phần do thiết kế). Control dương tổng hợp trượt (C1 p 0.997, C2 0.990): audit không chứng minh được độ nhạy. Xem README, ADR-0022."                      # điền khi finished/failed/abandoned (kể cả kết quả âm)

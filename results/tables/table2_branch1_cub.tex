@@ -1,0 +1,27 @@
+% Tu dong sinh boi scripts/generate_paper1_artifacts.py — khong sua tay.
+\begin{table}[t]
+\centering\small
+\caption{Branch 1, CUB val (5 seeds). OIS: intervention excess; the last five columns give accuracy after correcting $k$ random attribute groups (linear head).}\label{tab:b1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & Acc. & Concept acc. & OIS & \multicolumn{5}{c}{Acc. after correcting $k$ groups} \\
+ & & & & 0 & 7 & 14 & 21 & 28 \\
+\midrule
+\multicolumn{9}{l}{\textit{EXP-0003 (rule head, 5 seeds)}} \\
+DiffHA (binary) & 0.322 & 0.900 & 0.123 & \multicolumn{5}{c}{—} \\
+Soft-CBM (binary) & 0.617 & 0.890 & 0.180 & \multicolumn{5}{c}{—} \\
+DiffHA (graded) & 0.268 & 0.803 & 0.147 & \multicolumn{5}{c}{—} \\
+Uniform (graded) & 0.267 & 0.805 & 0.144 & \multicolumn{5}{c}{—} \\
+Hard-CBM (graded) & 0.550 & 0.783 & 0.115 & \multicolumn{5}{c}{—} \\
+Ord2 (graded) & 0.258 & 0.805 & 0.147 & \multicolumn{5}{c}{—} \\
+Random rules & 0.390 & 0.811 & 0.093 & \multicolumn{5}{c}{—} \\
+\midrule
+\multicolumn{9}{l}{\textit{EXP-0004/0005 (linear head, diagnostic, 5 seeds)}} \\
+Soft-CBM & 0.617 & 0.890 & 0.180 & 0.617 & 0.788 & 0.892 & 0.923 & 0.914 \\
+Uniform & 0.544 & 0.905 & 0.130 & 0.544 & 0.604 & 0.642 & 0.625 & 0.541 \\
+Ord2 & 0.551 & 0.903 & 0.093 & 0.551 & 0.683 & 0.809 & 0.871 & 0.886 \\
+DiffHA & 0.549 & 0.902 & 0.111 & 0.549 & 0.631 & 0.704 & 0.718 & 0.654 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,40 @@
+id: EXP-0019
+title: Gaussian khoá tâm HA (ha_gauss, ord2_gauss) trên 10 tập Nhánh 2
+hypothesis: H2.2
+status: finished
+created: '2026-12-20'
+supersedes: null
+question: Gaussian tự do hơn HA dưới nhiễu là do hình dạng hàm thuộc hay do cấu trúc
+  mốc HA?
+falsification: R1/R2/R3 theo docs/design/stage9_exp0019_ha_gaussian.md mục 2 (Holm);
+  không có cổng Go/Kill.
+config: configs/base.yaml
+data:
+  datasets:
+  - b2_wdbc
+  - b2_diabetes
+  - b2_segment
+  - b2_page_blocks
+  - b2_waveform_5000
+  - b2_spambase
+  - b2_wall_robot_navigation
+  - b2_satimage
+  - b2_pendigits
+  - b2_magictelescope
+code:
+  commit: ''
+  entrypoint: scripts/run_exp0019.sh
+compute:
+  where: local CPU (40 core)
+  queue: ''
+  job_ids: []
+seeds:
+- 0
+- 1
+- 2
+metrics:
+  primary: accuracy dưới nhiễu sigma 0.1
+storage: ''
+conclusion: R1, R2, R3 không đạt (p Holm 1.0, 0.111, 1.0). ha_gauss kém ha 2.6 điểm
+  dưới nhiễu và kém gauss 3.5 điểm; hình dạng tam giác không phải nguyên nhân. HA
+  hơn Ord2 dưới nhiễu +0.9 điểm (p thô 0.019) nhưng không qua Holm. Xem README.

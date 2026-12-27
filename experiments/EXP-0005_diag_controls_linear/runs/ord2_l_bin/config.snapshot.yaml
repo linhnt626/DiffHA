@@ -1,0 +1,14 @@
+{
+  "run": "ord2_l_bin",
+  "eval": "val",
+  "fingerprint": {
+    "trials": 20,
+    "max_epochs": 200,
+    "leakage": true,
+    "code": "9d1aab3616c8966a6e85157bfd8f684e58a1b80eb1ff0f25495f7bde4fc4082e",
+    "data": [
+      "a15586b83e70540ba3cc03365b96d1fd15af53de0a574d848c9ecbeaa2cc6049",
+      "53d1d7266c6b86f608d5968c02d4f9a92cd4003c91cab8881520d91a4efd241f"
+    ]
+  }
+}

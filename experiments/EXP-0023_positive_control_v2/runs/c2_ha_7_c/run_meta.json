@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-27T14:59:01+0700",
+  "seed": null,
+  "host": "linhnt-Z10PE-D16-WS",
+  "python": "3.12.0",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "git_commit": "3b0d036c193162b22c8a413ee7503b230010b11f",
+  "git_dirty": true,
+  "config_sha256": null,
+  "pbs_jobid": null,
+  "cuda_visible_devices": null,
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce GTX 1080 Ti"
+}

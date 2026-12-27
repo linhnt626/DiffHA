@@ -1,0 +1,17 @@
+files:
+  exp.yaml: 038abd52077c4a7b7dfd9059ecac29bee5524354e2d477d0957e55ca79c7bcba
+  runs/diffha_l_bin/config.snapshot.yaml: 31f472500427e088a0bf0f8e5f5a1b2a0626af5c87cd63afb4283853143d77fb
+  runs/diffha_l_bin/run_meta.json: 6a810f11343bc375938fc6b01e582263375e298c0270de6f83573103a0ce9bd7
+  runs/diffha_l_bin/seed0_val.npz: 27ddd85df3bfb966b6c48da50bbd80946625b82f531ca9bf4f7e0d2612fc5fdf
+  runs/diffha_l_bin/seed0_val/run_meta.json: 906c54bf638f397e6d0672a13236a76b68f2480a80b758a747096185828cc686
+  runs/diffha_l_bin/seed1_val.npz: 6c093d90399cd77ec1940afc540ad41f2950be4de37272b02abdc12331cb75fa
+  runs/diffha_l_bin/seed1_val/run_meta.json: 19e3bd8ae5c9878c9eb8c0d87c380a238dac0ffe54faea9cd6b034e4f3735302
+  runs/diffha_l_bin/seed2_val.npz: 8813e61e5fefe8dd51be2fada1b9cb4b38cada4226cd27bcc0abba915eca61f0
+  runs/diffha_l_bin/seed2_val/run_meta.json: 6b43c91db0292e25df96f3d53e431f8e59e048926220dd01cc9a349b827b1c87
+  runs/diffha_l_bin/seed3_val.npz: c209b7737c1db67a3510cccaa1da36d590d9b5ea9654dbe66339cb47587cc77b
+  runs/diffha_l_bin/seed3_val/run_meta.json: 10fe6a38cd90524654c9330f7b10beed416c900daf2078a683b656ea10a72a9f
+  runs/diffha_l_bin/seed4_val.npz: e42ad42ebbf4eeb8ebbd86d824219958f5c40431f2f758c39cec2dd8dab38663
+  runs/diffha_l_bin/seed4_val/run_meta.json: 1ced5b9a7153322a486bfd9f7a4964ca0411115fc6a8e3dcc56ab32b9769da27
+  runs/diffha_l_bin/tune.json: 5f23b234bf77930615da23558c30c9137c184ade627420dae539e62de448b1f9
+  summary/experiment_summary.json: 055b75ef843eae7becb65dbc4a6e607ae66a2f05cb5da82d8dc0fa5f5395b2c4
+frozen_on: '2026-12-22'

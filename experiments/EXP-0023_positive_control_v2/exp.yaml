@@ -1,0 +1,23 @@
+id: "EXP-0023"
+title: "b2_positive_control_v2"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "Control dương v2: pipeline Branch 2 có phát hiện được HA hơn Ord2 (chân lý HA) và Ord2 hơn HA (chân lý Ord2) khi chênh đủ lớn?"
+falsification: "docs/design/stage9_exp0023_positive_control_v2.md mục 2 (ADR-0023): V trượt thì control vô thông tin; C1/C2 trượt thì audit mù chiều đó."
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: []                      # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: ""                    # vd scripts/train.py --config ...
+compute:
+  where: ""                         # local | hpc
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: ""
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0023
+conclusion: "V đạt cả hai họ (0.975, 0.976 >= 0.9667). C1: HA hơn Ord2 +8.70 điểm [7.69, 9.56], p Holm 0.002. C2: Ord2 hơn HA +1.77 điểm [1.47, 2.12], p Holm 0.002. Audit nhạy với chênh >= 1.8 điểm trong thế giới tổng hợp D=8, N=4000."

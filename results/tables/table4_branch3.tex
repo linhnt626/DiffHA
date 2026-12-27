@@ -1,0 +1,15 @@
+% Tu dong sinh boi scripts/generate_paper1_artifacts.py — khong sua tay.
+\begin{table}[t]
+\centering\small
+\caption{Branch 3, subject-disjoint splits (20 per dataset). Error-detection AUROC (G1) and prediction-set size (G2). $F_{Ord2}$ comes from the separate Ord2 classifier. Target coverage is $1-\alpha$.}\label{tab:b3}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Data, $\alpha$ & Base AUROC & $+F_{HA}$ & $+F_{Ord2}$ & Entropy & Size: HA-norm. & Size: LAC-HA & Size: Ord2-norm. & Cov. HA-norm. \\
+\midrule
+HAR, 0.2 & 0.851 & 0.851 & 0.844 & 0.851 & 1.03 & 1.03 & 1.06 & 0.898 \\
+Mice, 0.1 & 0.604 & 0.606 & 0.629 & 0.603 & 6.79 & 5.57 & 6.64 & 0.952 \\
+Mice, 0.2 & 0.604 & 0.606 & 0.629 & 0.603 & 4.94 & 3.98 & 4.83 & 0.856 \\
+\bottomrule
+\end{tabular}}
+\end{table}

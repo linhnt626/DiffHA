@@ -1,0 +1,23 @@
+id: "EXP-0003"
+title: "Cong M1 tren CUB val"
+hypothesis: "H1.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "DiffHA-CBM có qua cổng M1 trên CUB val (P2 và P1 hoặc P3)?"  # câu hỏi cụ thể thí nghiệm trả lời
+falsification: "Luật Go/Pivot ở docs/design/stage9_branch1.md mục 7"  # kết quả nào bác bỏ giả thuyết
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [cub_200_2011]  # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_cbm.py rồi scripts/gate_m1.py"  # vd scripts/train.py --config ...
+compute:
+  where: local  # GTX 1080 Ti
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2, 3, 4]  
+metrics:
+  primary: "P1, P2, P3 (Holm); S1"  
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0003
+conclusion: "PIVOT theo luat dong bang: P2 truot (0.322 vs 0.617), P3 va S1 truot; P1 dat danh nghia, xem README"                   # điền khi finished/failed/abandoned (kể cả kết quả âm)

@@ -1,0 +1,29 @@
+id: EXP-0009
+title: 'M2 Nhanh 2: page_blocks, 5-fold x 3 seed'
+hypothesis: H2.1
+status: finished
+created: '2026-12-20'
+supersedes: null
+question: HA-SQM co khong kem Gaussian ANFIS qua 1.5 diem (Q1), hon Ord2 (Q2), ben
+  nhieu hon (Q3) tren tap nay? (so lieu tong hop o buoc phan tich 10 tap)
+falsification: 'Theo ADR-0009: Q1 va Q2 phai dat tren 10 tap; don vi thong ke la tap,
+  nen mot EXP khong tu quyet dinh.'
+config: configs/base.yaml
+data:
+  datasets:
+  - b2_page_blocks
+code:
+  commit: ''
+  entrypoint: scripts/run_branch2.py --dataset b2_page_blocks --seeds 3
+compute:
+  where: local CPU (40 core)
+  queue: ''
+  job_ids: []
+seeds:
+- 0
+- 1
+- 2
+metrics:
+  primary: test accuracy; noisy accuracy sigma 0.1
+storage: ''
+conclusion: 'Xem ADR-0010: tong hop 10 tap, Q1 dat, Q2 va Q3 truot, M2 = Kill'

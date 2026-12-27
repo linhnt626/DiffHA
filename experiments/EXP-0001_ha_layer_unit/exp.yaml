@@ -1,0 +1,27 @@
+id: EXP-0001
+title: gradcheck + order-crossing trên 3 tập bảng
+hypothesis: H1.1
+status: finished
+created: '2026-12-20'
+supersedes: null
+question: Tầng HA có luôn cho các mốc SQM tăng ngặt với khoảng cách >= eps^3, và HA
+  có đảo thứ tự trên dữ liệu thật không?
+falsification: Có điểm (theta, alpha) trong [eps,1-eps]^2 làm khoảng cách nhỏ nhất
+  < eps^3, hoặc HA đảo thứ tự ở bất kỳ tập nào, hoặc một test fail.
+config: configs/base.yaml
+data:
+  datasets: []
+code:
+  commit: ''
+  entrypoint: scripts/run_exp0001.py
+compute:
+  where: local
+  queue: ''
+  job_ids: []
+seeds: []
+metrics:
+  primary: min_gap/eps^3 >= 1; order_crossing_ha = 0
+storage: ''
+conclusion: 'Đạt: cận eps^3 đúng trên lưới 201x201 với 5 giá trị eps (float64), 76/76
+  test pass, HA 0% đảo thứ tự trên 10 tập (Gaussian tự do 46,8%). Chứng minh giấy:
+  docs/proofs/eps_cubed_bound.md.'

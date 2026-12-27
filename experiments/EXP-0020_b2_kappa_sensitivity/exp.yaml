@@ -1,0 +1,23 @@
+id: "EXP-0020"
+title: "b2_kappa_sensitivity"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "Kết luận của EXP-0019 (Gaussian khóa tâm không giúp HA dưới nhiễu) có phụ thuộc κ=0.5 không?"                        # câu hỏi cụ thể thí nghiệm trả lời
+falsification: "Khám phá, không có cổng. Nếu κ=0.7 cải thiện rõ nhiễu của ha_gauss thì kết luận EXP-0019 chỉ đúng với κ=0.5 (ADR-0017)."                   # kết quả nào bác bỏ giả thuyết
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [b2_pendigits]                      # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0020.sh"                    # vd scripts/train.py --config ...
+compute:
+  where: "local CPU (40 core)"                         # local | hpc
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: "accuracy dưới nhiễu sigma 0.1 (mô tả, không kiểm định)"
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0020
+conclusion: "Trên pendigits ha_gauss tăng đơn điệu theo κ: noisy 0.1 = 0.678 (κ=0.3), 0.800 (0.5), 0.859 (0.7); ha tam giác 0.846, gauss tự do 0.904. κ=0.5 của EXP-0019 hẹp; ở κ=0.7 ha_gauss ngang/nhỉnh ha nhưng vẫn kém gauss tự do 4.5 điểm; chưa bão hòa ở 0.7. Một tập, khám phá. Xem README và ADR-0018."                      # điền khi finished/failed/abandoned (kể cả kết quả âm)

@@ -1,0 +1,9 @@
+# Cấu hình gốc. Mỗi thí nghiệm copy/ghi đè vào experiments/EXP-*/runs/<run>/config.snapshot.yaml
+seed: 42
+data:
+  dataset_id: ""        # khớp data/DATA_MANIFEST.yaml
+  split: ""             # file trong data/splits/
+train:
+  epochs: 0
+  batch_size: 0
+  lr: 0.0

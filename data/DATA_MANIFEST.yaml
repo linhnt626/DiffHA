@@ -1,0 +1,214 @@
+datasets:
+- id: heart_statlog
+  description: Statlog Heart
+  source_url: https://www.openml.org/d/53
+  license: CC BY 4.0 (UCI), cần xác minh trên trang nguồn
+  version: v1
+  retrieved: '2026-12-20'
+  path: data/raw/heart_statlog.csv
+  sha256: d7863405480643aaeafe6cd979c670a8f8d773848bb7dcfeb91ccc4b7a3b400d
+  n_samples: 270
+  splits:
+    5fold: data/splits/heart_statlog_5fold.json
+  notes: Mỗi mẫu là một đối tượng; 5-fold stratified, seed 42 (scripts/prepare_tabular.py)
+- id: diabetes_pima
+  description: Pima Indians Diabetes
+  source_url: https://www.openml.org/d/37
+  license: "không xác định từ chủ dữ liệu (OpenML: Public); xem docs/licenses/pima_wdbc_2026-12-27.md"
+  version: v1
+  retrieved: '2026-12-20'
+  path: data/raw/diabetes_pima.csv
+  sha256: 3da6d7849e3faeaec68309a79b4f4a12c776a752d286f7f20ae644252ce6d029
+  n_samples: 768
+  splits:
+    5fold: data/splits/diabetes_pima_5fold.json
+  notes: Mỗi mẫu là một đối tượng; 5-fold stratified, seed 42 (scripts/prepare_tabular.py)
+- id: breast_cancer_wdbc
+  description: Breast Cancer Wisconsin Diagnostic (bản sklearn)
+  source_url: https://archive.ics.uci.edu/dataset/17
+  license: CC BY 4.0
+  version: v1
+  retrieved: '2026-12-20'
+  path: data/raw/breast_cancer_wdbc.csv
+  sha256: 75a1d74a59df9cb0a78ecc0a36085bf8a85239557f178d3b8d758e88b26416e1
+  n_samples: 569
+  splits:
+    5fold: data/splits/breast_cancer_wdbc_5fold.json
+  notes: Mỗi mẫu là một đối tượng; 5-fold stratified, seed 42 (scripts/prepare_tabular.py)
+- id: cub_200_2011
+  description: CUB-200-2011 (ảnh chim, 200 lớp, thuộc tính; giải nén ở data/interim,
+    feature cache ở data/processed)
+  source_url: https://data.caltech.edu/records/65de6-vp158
+  license: cần xác minh (nghiên cứu phi thương mại)
+  version: v1
+  retrieved: '2026-12-20'
+  path: data/raw/CUB_200_2011.tgz
+  sha256: 0c685df5597a8b24909f6a7c9db6d11e008733779a671760afef78feb49bf081
+  n_samples: 11788
+  splits: {}
+  notes: md5 97eceeb196236b17998738112f37df78; tar -tzf đọc hết không lỗi. Chưa có
+    split 112 attribute của Koh et al.
+- id: b2_magictelescope
+  description: OpenML MagicTelescope (ID 1120), Nhánh 2
+  source_url: https://www.openml.org/d/1120
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_magictelescope.csv
+  sha256: 32db4cd1b852efc808191a871701513abb90f97347548cb8573f1a5f8270b9ce
+  n_samples: 19020
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_spambase
+  description: OpenML spambase (ID 44), Nhánh 2
+  source_url: https://www.openml.org/d/44
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_spambase.csv
+  sha256: 716ec8f13ab91d9f6e16ea9df5759fb3e3b6827f55b3e7f31e329656408d0a45
+  n_samples: 4601
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_wdbc
+  description: OpenML wdbc (ID 1510), Nhánh 2
+  source_url: https://www.openml.org/d/1510
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_wdbc.csv
+  sha256: db24e01108d478d4c7d970e47e74b0cea7ba1c460d8c8fd2fe388048c0386df0
+  n_samples: 569
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_diabetes
+  description: OpenML diabetes (ID 37), Nhánh 2
+  source_url: https://www.openml.org/d/37
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_diabetes.csv
+  sha256: 569eed09a92484f49c72701f6266b0a56f13699cb57d2aa702a090dca12adc5c
+  n_samples: 768
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_page_blocks
+  description: OpenML page-blocks (ID 30), Nhánh 2
+  source_url: https://www.openml.org/d/30
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_page_blocks.csv
+  sha256: e460eb4bda6684845af839c9cac26c68a207fbb096de0b67867e80b5e1cd0ab1
+  n_samples: 5473
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_waveform_5000
+  description: OpenML waveform-5000 (ID 60), Nhánh 2
+  source_url: https://www.openml.org/d/60
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_waveform_5000.csv
+  sha256: 3c78e37694d23cb440a0298f48c8185a136485adaf9c324fb3f792a1fa4d2faa
+  n_samples: 5000
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_satimage
+  description: OpenML satimage (ID 182), Nhánh 2
+  source_url: https://www.openml.org/d/182
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_satimage.csv
+  sha256: ae326062da1bd5b357ba0f672cd16213c234309c2b3cdd99c3d81ddf91cfe1be
+  n_samples: 6430
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_segment
+  description: OpenML segment (ID 36), Nhánh 2
+  source_url: https://www.openml.org/d/36
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_segment.csv
+  sha256: 14f3c8110ca4f926f98d712ac9ed953cf22047c55ed8e508e85228c4553ecd9d
+  n_samples: 2310
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_wall_robot_navigation
+  description: OpenML wall-robot-navigation (ID 1497), Nhánh 2
+  source_url: https://www.openml.org/d/1497
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_wall_robot_navigation.csv
+  sha256: 3650899fb49a8d487e0f59ff6bccc36c79391f9fff4f95c2bfc476aa4614bdac
+  n_samples: 5456
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b2_pendigits
+  description: OpenML pendigits (ID 32), Nhánh 2
+  source_url: https://www.openml.org/d/32
+  license: 'OpenML: Public; giấy phép gốc cần xác minh trước khi công bố'
+  version: v1
+  retrieved: '2026-12-25'
+  path: data/raw/b2_pendigits.csv
+  sha256: d95f9f0f51b7c4375a23d61e441a3e6ce3d232e5ac147ea8a3cc7276622fc924
+  n_samples: 10992
+  splits:
+    5fold_x3seed: 'tạo lúc chạy: StratifiedKFold(5, shuffle, random_state=seed), seed
+      0-2'
+  notes: Mỗi mẫu là một đối tượng độc lập; cột target là nhãn lớp mã hoá theo thứ
+    tự chữ cái.
+- id: b3_uci_har
+  description: UCI HAR, 30 chủ thể, 6 hoạt động (Nhánh 3)
+  source_url: https://archive.ics.uci.edu/dataset/240
+  license: CC BY 4.0
+  version: v1
+  retrieved: '2026-12-26'
+  path: data/raw/b3_uci_har.csv
+  sha256: 16d14b26439f400b9c6fe8db2ac41925a64beeb0e54a4bd6fe7ca3916b688b64
+  n_samples: 10299
+  splits:
+    subject_disjoint: 'tạo lúc chạy: train/cal/test theo chủ thể, ≥ 20 lần chia'
+  notes: Cột subject = đơn vị hoán vị của HCP; target mã hoá theo thứ tự chữ cái/số.
+- id: b3_mice_protein
+  description: Mice Protein Expression, 73 chuột, 8 lớp (Nhánh 3)
+  source_url: https://www.openml.org/d/46617
+  license: CC BY 4.0
+  version: v1
+  retrieved: '2026-12-26'
+  path: data/raw/b3_mice_protein.csv
+  sha256: c13cd89a209605b1aa2422cb075d00fb482b495c0692daeb13727dbd7f5bb1cb
+  n_samples: 1095
+  splits:
+    subject_disjoint: 'tạo lúc chạy: train/cal/test theo chủ thể, ≥ 20 lần chia'
+  notes: Cột subject = đơn vị hoán vị của HCP; target mã hoá theo thứ tự chữ cái/số.

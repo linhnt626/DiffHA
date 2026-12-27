@@ -1,0 +1,163 @@
+# Mỗi bảng/hình dùng trong paper. Tự sinh bởi scripts/generate_paper1_artifacts.py (sha256 tính từ file).
+# F4 là minh họa lý thuyết từ công thức SQM (exp rỗng), không phải kết quả thí nghiệm.
+results:
+- id: T1
+  path: results/tables/table1_gates.tex
+  exp:
+  - EXP-0003
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  - EXP-0016
+  - EXP-0018
+  - EXP-0019
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: df28a663b1c12d742bc537f05a6d1d5a9b99e60d7e83f54ef50183d85c0d91b1
+- id: T2
+  path: results/tables/table2_branch1_cub.tex
+  exp:
+  - EXP-0003
+  - EXP-0004
+  - EXP-0005
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 02b913e61e8047842a7a5f1082e1edfa3a88c2ccdf3a26903b0ff5a6359a5c26
+- id: T3
+  path: results/tables/table3_branch2_openml.tex
+  exp:
+  - EXP-0001
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  - EXP-0019
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: a36d60e215bb9e7792fb606a92f982ff7bfb8ebd5d4cb8624639e12775cfad33
+- id: T3b
+  path: results/tables/table3b_branch2_std.tex
+  exp:
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 11303cf71aafd1951c5bb63081601d4794651a35bdee33538655c88994e119e4
+- id: T4
+  path: results/tables/table4_branch3.tex
+  exp:
+  - EXP-0016
+  - EXP-0018
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: ab3a46167ee80cc733eb6a8ef1abcc31cc06002a7fd1c7c20e1eb69ba7d7c8c9
+- id: N1
+  path: results/numbers.tex
+  exp:
+  - EXP-0001
+  - EXP-0003
+  - EXP-0004
+  - EXP-0005
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  - EXP-0016
+  - EXP-0018
+  - EXP-0019
+  - EXP-0020
+  - EXP-0021
+  - EXP-0022
+  - EXP-0023
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 9a640ea447719c64af74900bdf64ef06018fb61432210e8702e24f8b5e46c624
+- id: F1
+  path: results/figures/fig1_eps_bound.pdf
+  exp:
+  - EXP-0001
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: a250f0f866cdd69d4a6737758fa10bfada066f419ab6011824c87523bfd72b86
+- id: F1s
+  path: results/figures/fig1_eps_bound.svg
+  exp:
+  - EXP-0001
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: e913079dcf937e758dee82bc20a44fb5838f77fb8baa2b810bd83adfa5dec538
+- id: F2
+  path: results/figures/fig2_intervention.pdf
+  exp:
+  - EXP-0004
+  - EXP-0005
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 26574bba780bff3fc41a79016af99ba956ffae40d6c9e92c60a4c9d0fde60130
+- id: F2s
+  path: results/figures/fig2_intervention.svg
+  exp:
+  - EXP-0004
+  - EXP-0005
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: c9a410fbabf754025cdb505a1ffc3c16df39bb9dbc355657f612670a4c414c30
+- id: F3
+  path: results/figures/fig3_order_crossing.pdf
+  exp:
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  - EXP-0019
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 95d9e4e59d460f5843e0722cfac235226f49214d4a0807e4540d30fc82b5408d
+- id: F3s
+  path: results/figures/fig3_order_crossing.svg
+  exp:
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  - EXP-0019
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: d2a2289dd241733004657184be548de84221e6d7ba32f01a380f988e215d288e
+- id: F4
+  path: results/figures/fig4_partition_entropy.pdf
+  exp: []
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 8731b3bd41e6e0b461eba0bbed6b4585bdde42dfb73200eabacdd2a87b8271ce
+- id: F4s
+  path: results/figures/fig4_partition_entropy.svg
+  exp: []
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: 4d15e633212a060b6ca517baa15e2e70344ee24615c365fff58fe8229ba15111

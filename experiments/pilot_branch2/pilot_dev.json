@@ -1,0 +1,138 @@
+{
+  "vehicle": {
+    "openml_id": 54,
+    "licence": "Public",
+    "n": 846,
+    "features": 18,
+    "summary": {
+      "ha/rules": {
+        "test_mean": 0.7352941036224365,
+        "test_std": 0.009605841556008675,
+        "crossings": 0.0
+      },
+      "ha/linear": {
+        "test_mean": 0.7235294183095297,
+        "test_std": 0.03362043154117652,
+        "crossings": 0.0
+      },
+      "uniform/rules": {
+        "test_mean": 0.7274509867032369,
+        "test_std": 0.019410787277490262,
+        "crossings": 0.0
+      },
+      "uniform/linear": {
+        "test_mean": 0.7196078499158224,
+        "test_std": 0.040279688834882706,
+        "crossings": 0.0
+      },
+      "ord2/rules": {
+        "test_mean": 0.756862739721934,
+        "test_std": 0.016867314987979186,
+        "crossings": 0.0
+      },
+      "ord2/linear": {
+        "test_mean": 0.7215686440467834,
+        "test_std": 0.024174171119769685,
+        "crossings": 0.0
+      },
+      "ordfull/rules": {
+        "test_mean": 0.7313725352287292,
+        "test_std": 0.005545935208154502,
+        "crossings": 0.0
+      },
+      "ordfull/linear": {
+        "test_mean": 0.7235293984413147,
+        "test_std": 0.025414667890688677,
+        "crossings": 0.0
+      },
+      "gauss/rules": {
+        "test_mean": 0.7666666706403097,
+        "test_std": 0.02464667833922083,
+        "crossings": 0.29629630347092945
+      },
+      "gauss/linear": {
+        "test_mean": 0.7098039189974467,
+        "test_std": 0.04664852210606789,
+        "crossings": 0.6481481591860453
+      },
+      "logreg": {
+        "test_mean": 0.7058823529411765,
+        "test_std": 0.03463435633854059,
+        "crossings": 0.0
+      },
+      "mlp": {
+        "test_mean": 0.7980392156862745,
+        "test_std": 0.019410774385513047,
+        "crossings": 0.0
+      }
+    }
+  },
+  "steel-plates-fault": {
+    "openml_id": 1504,
+    "licence": "Public",
+    "n": 1941,
+    "features": 33,
+    "summary": {
+      "ha/rules": {
+        "test_mean": 0.9982862075169882,
+        "test_std": 0.0012118342862842326,
+        "crossings": 0.0
+      },
+      "ha/linear": {
+        "test_mean": 0.9931448300679525,
+        "test_std": 0.003206212151729531,
+        "crossings": 0.0
+      },
+      "uniform/rules": {
+        "test_mean": 0.999143103758494,
+        "test_std": 0.0012118342862842326,
+        "crossings": 0.0
+      },
+      "uniform/linear": {
+        "test_mean": 0.9914310375849406,
+        "test_std": 0.004369330656563107,
+        "crossings": 0.0
+      },
+      "ord2/rules": {
+        "test_mean": 0.9982862075169882,
+        "test_std": 0.0012118342862842326,
+        "crossings": 0.0
+      },
+      "ord2/linear": {
+        "test_mean": 0.9905741413434347,
+        "test_std": 0.002423668572568465,
+        "crossings": 0.0
+      },
+      "ordfull/rules": {
+        "test_mean": 0.9974293112754822,
+        "test_std": 0.002098958554198259,
+        "crossings": 0.0
+      },
+      "ordfull/linear": {
+        "test_mean": 0.9931448300679525,
+        "test_std": 0.004369330656563107,
+        "crossings": 0.0
+      },
+      "gauss/rules": {
+        "test_mean": 0.9948586225509644,
+        "test_std": 0.002098958554198259,
+        "crossings": 0.24242424964904785
+      },
+      "gauss/linear": {
+        "test_mean": 0.9940017263094584,
+        "test_std": 0.003206212151729531,
+        "crossings": 0.2828282912572225
+      },
+      "logreg": {
+        "test_mean": 1.0,
+        "test_std": 0.0,
+        "crossings": 0.0
+      },
+      "mlp": {
+        "test_mean": 1.0,
+        "test_std": 0.0,
+        "crossings": 0.0
+      }
+    }
+  }
+}

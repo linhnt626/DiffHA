@@ -1,0 +1,8 @@
+files:
+  exp.yaml: 915bf793937f39a27ecd450836d7e8fee71436b0ef3a233d036c228a6b3a9e7a
+  runs/main/config.snapshot.yaml: 6bff1e8bacfb4f4deda09b908cb9c7f78516d696c90823475576e183e7d712c0
+  runs/main/junit.xml: 49b2c56280069de664517364c771754e05c20b9b770c0d374c3b5716fcd6b296
+  runs/main/results.json: aab9fcf4ac6c6d2bbddbb515adfe12b28a5bf68363e1cdd981690a609891a6ce
+  runs/main/run_meta.json: ee2ffdbfbf37ebac9178d0e56e3f8fc67c260e6998eb1c8dc462534d90e8019d
+  summary/experiment_summary.json: aab9fcf4ac6c6d2bbddbb515adfe12b28a5bf68363e1cdd981690a609891a6ce
+frozen_on: '2026-12-26'

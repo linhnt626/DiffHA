@@ -1,0 +1,23 @@
+id: "{{EXP_ID}}"
+title: "{{EXP_TITLE}}"
+hypothesis: "{{HYPOTHESIS}}"        # H1.. trong research-state.yaml
+status: planned                     # planned | running | finished | failed | abandoned
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: ""                        # câu hỏi cụ thể thí nghiệm trả lời
+falsification: ""                   # kết quả nào bác bỏ giả thuyết
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: []                      # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: ""                    # vd scripts/train.py --config ...
+compute:
+  where: ""                         # local | hpc
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: []
+metrics:
+  primary: ""
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/{{EXP_ID}}
+conclusion: ""                      # điền khi finished/failed/abandoned (kể cả kết quả âm)

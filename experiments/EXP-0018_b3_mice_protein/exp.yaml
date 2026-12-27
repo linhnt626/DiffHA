@@ -1,0 +1,47 @@
+id: EXP-0018
+title: 'M3 Nhanh 3: Mice Protein 27/8/16/22, 20 chia'
+hypothesis: H3.1
+status: finished
+created: '2026-12-20'
+supersedes: null
+question: F (entropia do thuoc) cua HA co thong tin ve loi va lam tap HCP nho hon
+  LAC va hon Ord2 tren tap nay? (G1/G2 trong ADR-0012)
+falsification: 'Theo ADR-0012: Go can G1 va G2 tren ca hai tap; mot EXP khong tu quyet
+  dinh.'
+config: configs/base.yaml
+data:
+  datasets:
+  - b3_mice_protein
+code:
+  commit: ''
+  entrypoint: scripts/run_branch3.py --dataset b3_mice_protein --splits 20
+compute:
+  where: local CPU (40 core)
+  queue: ''
+  job_ids: []
+seeds:
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
+- 9
+- 10
+- 11
+- 12
+- 13
+- 14
+- 15
+- 16
+- 17
+- 18
+- 19
+metrics:
+  primary: AUROC gain, set size at alpha
+storage: ''
+conclusion: 'Xem ADR-0013: M3 = Kill (G1, G2 truot; F entropy cua HA khong them thong
+  tin loi, khong thu nho tap)'

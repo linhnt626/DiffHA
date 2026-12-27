@@ -1,0 +1,180 @@
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   13.3s remaining:   36.5s
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   13.9s remaining:   12.2s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   14.7s remaining:    3.7s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:   15.8s finished
+b2_wdbc: 15 runs, 16s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   12.0s remaining:   33.0s
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   13.4s remaining:   11.7s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   13.8s remaining:    3.5s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:   14.6s finished
+b2_diabetes: 15 runs, 15s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   55.0s remaining:  2.5min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   58.0s remaining:   50.7s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.0min remaining:   15.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.2min finished
+b2_segment: 15 runs, 73s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.6min remaining:  4.5min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.8min remaining:  1.6min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.9min remaining:   29.2s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.3min finished
+b2_page_blocks: 15 runs, 138s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.4min remaining:  3.7min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.6min remaining:  1.4min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.8min remaining:   27.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.0min finished
+b2_waveform_5000: 15 runs, 122s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  2.2min remaining:  6.2min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  2.3min remaining:  2.1min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  2.5min remaining:   37.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.9min finished
+b2_spambase: 15 runs, 177s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  2.0min remaining:  5.5min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  2.1min remaining:  1.9min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  2.4min remaining:   35.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.6min finished
+b2_wall_robot_navigation: 15 runs, 158s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  3.6min remaining:  9.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  3.8min remaining:  3.3min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  4.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  4.4min finished
+b2_satimage: 15 runs, 266s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  6.6min remaining: 18.2min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  6.7min remaining:  5.9min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  6.8min remaining:  1.7min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  7.8min finished
+b2_pendigits: 15 runs, 465s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  3.7min remaining: 10.3min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  4.6min remaining:  4.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  5.0min remaining:  1.3min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  5.4min finished
+b2_magictelescope: 15 runs, 325s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   12.3s remaining:   33.9s
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   13.1s remaining:   11.5s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   13.9s remaining:    3.5s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:   16.1s finished
+b2_wdbc: 15 runs, 16s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   12.0s remaining:   33.0s
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   12.3s remaining:   10.8s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   13.6s remaining:    3.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:   14.4s finished
+b2_diabetes: 15 runs, 14s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   49.9s remaining:  2.3min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   52.8s remaining:   46.2s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   57.3s remaining:   14.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.1min finished
+b2_segment: 15 runs, 65s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.7min remaining:  4.7min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.9min remaining:  1.6min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.9min remaining:   29.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.0min finished
+b2_page_blocks: 15 runs, 118s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.4min remaining:  3.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.5min remaining:  1.3min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.6min remaining:   24.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.8min finished
+b2_waveform_5000: 15 runs, 107s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  2.0min remaining:  5.4min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  2.2min remaining:  1.9min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  2.4min remaining:   36.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.7min finished
+b2_spambase: 15 runs, 163s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.9min remaining:  5.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  2.0min remaining:  1.8min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  2.3min remaining:   35.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.6min finished
+b2_wall_robot_navigation: 15 runs, 156s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  3.7min remaining: 10.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  3.8min remaining:  3.3min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  4.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  4.4min finished
+b2_satimage: 15 runs, 261s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  5.9min remaining: 16.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  6.4min remaining:  5.6min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  6.5min remaining:  1.6min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  6.8min finished
+b2_pendigits: 15 runs, 410s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  4.2min remaining: 11.5min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  4.5min remaining:  3.9min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  5.0min remaining:  1.2min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  5.8min finished
+b2_magictelescope: 15 runs, 345s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   12.4s remaining:   34.0s
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   13.4s remaining:   11.7s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   14.5s remaining:    3.6s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:   15.4s finished
+b2_wdbc: 15 runs, 15s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   12.2s remaining:   33.5s
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   13.1s remaining:   11.4s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:   13.5s remaining:    3.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:   14.9s finished
+b2_diabetes: 15 runs, 15s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   44.9s remaining:  2.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:   54.3s remaining:   47.5s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.0min remaining:   15.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+b2_segment: 15 runs, 78s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.4min remaining:  4.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.7min remaining:  1.5min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.8min remaining:   27.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.2min finished
+b2_page_blocks: 15 runs, 130s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.4min remaining:  4.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.5min remaining:  1.3min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.7min remaining:   25.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.8min finished
+b2_waveform_5000: 15 runs, 111s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.8min remaining:  5.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  2.1min remaining:  1.8min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  2.3min remaining:   33.9s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.7min finished
+b2_spambase: 15 runs, 160s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  2.2min remaining:  6.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  2.4min remaining:  2.1min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  2.5min remaining:   36.8s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  2.9min finished
+b2_wall_robot_navigation: 15 runs, 173s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  3.6min remaining:  9.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  3.7min remaining:  3.2min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  4.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  4.3min finished
+b2_satimage: 15 runs, 257s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  5.6min remaining: 15.5min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  6.1min remaining:  5.4min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  6.3min remaining:  1.6min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  6.5min finished
+b2_pendigits: 15 runs, 390s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  4.5min remaining: 12.4min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  4.8min remaining:  4.2min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  5.1min remaining:  1.3min
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  5.7min finished
+b2_magictelescope: 15 runs, 345s

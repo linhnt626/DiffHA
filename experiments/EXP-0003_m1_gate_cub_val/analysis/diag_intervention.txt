@@ -1,0 +1,14 @@
+diffha_bin curve_rand_binary start 0.319 quarter/half/3q [0.3   0.268 0.217] end 0.16
+diffha_bin curve_ucp_binary start 0.319 quarter/half/3q [0.293 0.24  0.182] end 0.16
+soft_bin curve_rand_binary start 0.621 quarter/half/3q [0.783 0.9   0.938] end 0.92
+soft_bin curve_ucp_binary start 0.621 quarter/half/3q [0.829 0.92  0.913] end 0.92
+random_bin curve_rand_binary start 0.384 quarter/half/3q [0.368 0.274 0.127] end 0.035
+random_bin curve_ucp_binary start 0.384 quarter/half/3q [0.304 0.149 0.053] end 0.035
+hard_grad curve_rand_binary start 0.548 quarter/half/3q [0.483 0.406 0.32 ] end 0.232
+hard_grad curve_ucp_binary start 0.548 quarter/half/3q [0.486 0.406 0.284] end 0.232
+bin all-zero concept acc on val 0.796
+  class from GT binary train 1.0 val 1.0
+  class from GT graded train 1.0 val 1.0
+grad all-zero concept acc on val 0.741
+  class from GT binary train 0.845 val 0.389
+  class from GT graded train 0.8 val 0.376

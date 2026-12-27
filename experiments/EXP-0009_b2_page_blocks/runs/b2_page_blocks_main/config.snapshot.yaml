@@ -1,0 +1,36 @@
+{
+  "dataset": "b2_page_blocks",
+  "seeds": 3,
+  "folds": 5,
+  "variants": [
+    "ha",
+    "ord2",
+    "gauss",
+    "uniform",
+    "ordfull"
+  ],
+  "grid": [
+    [
+      0.003,
+      50
+    ],
+    [
+      0.003,
+      200
+    ],
+    [
+      0.01,
+      50
+    ],
+    [
+      0.01,
+      200
+    ]
+  ],
+  "sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "adr": "ADR-0009"
+}

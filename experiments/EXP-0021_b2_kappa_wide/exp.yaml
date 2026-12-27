@@ -1,0 +1,23 @@
+id: "EXP-0021"
+title: "b2_kappa_wide"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-26"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "Với κ rộng (0.7/1.0/1.5), ha_gauss có không kém ha tam giác dưới nhiễu trên 10 tập, và có hơn ord2_gauss không?"                        # câu hỏi cụ thể thí nghiệm trả lời
+falsification: "N(κ) trượt ở cả ba κ củng cố kết luận EXP-0019; xem docs/design/stage9_exp0021_kappa_wide.md mục 2 (ADR-0019)."                   # kết quả nào bác bỏ giả thuyết
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [b2_wdbc, b2_diabetes, b2_segment, b2_page_blocks, b2_waveform_5000, b2_spambase, b2_wall_robot_navigation, b2_satimage, b2_pendigits, b2_magictelescope]                      # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0021.sh"                    # vd scripts/train.py --config ...
+compute:
+  where: "local CPU (40 core)"                         # local | hpc
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: "accuracy nhiễu sigma 0.1; N(k) không kém ha (biên 1.5pt), S(k) hơn ord2_gauss; Wilcoxon 10 tập, Holm 6"
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0021
+conclusion: "κ rộng làm ha_gauss không kém ha tam giác ở cả 3 κ (N: p Holm 0.041/0.006/0.006); ha_gauss hơn ord2_gauss ở κ=0.7, 1.0 (p Holm 0.039, 0.041) nhưng không ở κ=1.5 (0.193); chênh ≤1.2 điểm. Kết luận EXP-0019 do σ hẹp. Xem README, ADR-0020."                      # điền khi finished/failed/abandoned (kể cả kết quả âm)

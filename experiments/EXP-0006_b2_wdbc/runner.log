@@ -1,0 +1,6 @@
+[Parallel(n_jobs=15)]: Using backend LokyBackend with 15 concurrent workers.
+[Parallel(n_jobs=15)]: Done   2 out of  15 | elapsed:   29.1s remaining:  3.2min
+[Parallel(n_jobs=15)]: Done   6 out of  15 | elapsed:   31.6s remaining:   47.4s
+[Parallel(n_jobs=15)]: Done  10 out of  15 | elapsed:   32.2s remaining:   16.1s
+[Parallel(n_jobs=15)]: Done  15 out of  15 | elapsed:   36.8s finished
+b2_wdbc: 15 runs, 37s

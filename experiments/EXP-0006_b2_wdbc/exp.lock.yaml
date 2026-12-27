@@ -1,0 +1,22 @@
+files:
+  exp.yaml: eb409df871f17bc40aef5ebeb21620599b0e224a1d538377dc179091968b1321
+  runs/b2_wdbc_main/config.snapshot.yaml: a0da2fdefa892294c21d7094252cff0d9f6c45343adaecb1b36ad37f2f7e4ec8
+  runs/b2_wdbc_main/results.json: b394a34fc69772414e7fc796b8a78282a5eab13c7f5e1d5b506cd22de9b2479a
+  runs/b2_wdbc_main/run_meta.json: f6c085726635f50b0e75067e3c405d8fbe75c46f27e22f1015499739966e5698
+  runs/b2_wdbc_main/tasks/s0_f0.json: e797b62c8b94565bb7b6b323f73812247a70557411a33cd74aa78c20155d55a2
+  runs/b2_wdbc_main/tasks/s0_f1.json: 43beafaeda771d3c634648385dbef3e73d76d54d785d4cdb72fe4395ddbdb3bf
+  runs/b2_wdbc_main/tasks/s0_f2.json: 8790f61084546fa996fd1d216e623cec3b5d4a3e5b2df409a8af2bed5a8eb495
+  runs/b2_wdbc_main/tasks/s0_f3.json: 7cc87cd1b9e6750b82234121885f9a36457d297112e52e7bf3359e249b14e02f
+  runs/b2_wdbc_main/tasks/s0_f4.json: 4f3ffcf4c556dc741cb5ce096396e11865b037176380582dcbf9902b3fc8f706
+  runs/b2_wdbc_main/tasks/s1_f0.json: 0f104b37628979a1b89efee245b0f19508b65d52eb74f86590be2ebc88a674ac
+  runs/b2_wdbc_main/tasks/s1_f1.json: 80174cc9c9fc388475fe850e817092c28362008a235d731affc6a519ac4f2fee
+  runs/b2_wdbc_main/tasks/s1_f2.json: 6a16652ef5d358d11f0e49c75b223ad5e425726c156b540c98d56c540c5db376
+  runs/b2_wdbc_main/tasks/s1_f3.json: 26ce3e08e57c9a77512e2ccebbcee524690788e4b58c2cc4bb1af162648b154a
+  runs/b2_wdbc_main/tasks/s1_f4.json: 7ce7635f929d3da5dfa4d024420af137260cad26b200ef306efc3d2977ff6320
+  runs/b2_wdbc_main/tasks/s2_f0.json: e8211329abca718a2d19b82d9552e3b98d761adc662e7a78add010cbb2aadf81
+  runs/b2_wdbc_main/tasks/s2_f1.json: cfc191aa68b57831bdb66140c101e10c6af4e1e5a87e64af446f00356a5e8b81
+  runs/b2_wdbc_main/tasks/s2_f2.json: 953ad6fde332e7c0fbc0bd2529dbcb215a1d51513285882b38578432fbb4ea44
+  runs/b2_wdbc_main/tasks/s2_f3.json: 801553e5f2fb8eeee0cccb3ead0d2d41009e525109fdfc8cfc63a288978ab12f
+  runs/b2_wdbc_main/tasks/s2_f4.json: 81322d65fa3e4a22b0ef82fc782b0514218759d4a9918d4cbcfdbf2fe7123e0d
+  summary/experiment_summary.json: adc9c6ff0478d0ff4a0be6f59570216bbd39919e851e193bb663bd15593a9bdf
+frozen_on: '2026-12-25'

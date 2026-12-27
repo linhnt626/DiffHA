@@ -1,0 +1,119 @@
+{
+  "experiment": "EXP-0001",
+  "protocol": "ADR-0004 mục 8 (đóng gói sau EXP-0003..0018)",
+  "eps_sweep_float64": [
+    {
+      "eps": 0.01,
+      "points": 40401,
+      "min_gap": 9.999999999992654e-07,
+      "eps_cubed": 1.0000000000000002e-06,
+      "ratio_min_gap_over_eps3": 0.9999999999992653,
+      "strictly_ordered": true,
+      "in_unit_interval": true,
+      "bound_holds": true
+    },
+    {
+      "eps": 0.02,
+      "points": 40401,
+      "min_gap": 8.000000000000015e-06,
+      "eps_cubed": 8.000000000000001e-06,
+      "ratio_min_gap_over_eps3": 1.0000000000000018,
+      "strictly_ordered": true,
+      "in_unit_interval": true,
+      "bound_holds": true
+    },
+    {
+      "eps": 0.05,
+      "points": 40401,
+      "min_gap": 0.00012499999999993072,
+      "eps_cubed": 0.00012500000000000003,
+      "ratio_min_gap_over_eps3": 0.9999999999994456,
+      "strictly_ordered": true,
+      "in_unit_interval": true,
+      "bound_holds": true
+    },
+    {
+      "eps": 0.1,
+      "points": 40401,
+      "min_gap": 0.0009999999999999996,
+      "eps_cubed": 0.0010000000000000002,
+      "ratio_min_gap_over_eps3": 0.9999999999999993,
+      "strictly_ordered": true,
+      "in_unit_interval": true,
+      "bound_holds": true
+    },
+    {
+      "eps": 0.2,
+      "points": 40401,
+      "min_gap": 0.007999999999999997,
+      "eps_cubed": 0.008000000000000002,
+      "ratio_min_gap_over_eps3": 0.9999999999999993,
+      "strictly_ordered": true,
+      "in_unit_interval": true,
+      "bound_holds": true
+    }
+  ],
+  "eps_bound_all_hold": true,
+  "pytest": {
+    "exit_code": 0,
+    "tests": 76,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "order_crossing_rate_10_datasets": {
+    "b2_wdbc": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.27333333690961203
+    },
+    "b2_diabetes": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.2
+    },
+    "b2_segment": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.5333333373069763
+    },
+    "b2_page_blocks": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.7866666674613952
+    },
+    "b2_waveform_5000": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.3766666680574417
+    },
+    "b2_spambase": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.3929824590682983
+    },
+    "b2_wall_robot_navigation": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.652777777115504
+    },
+    "b2_satimage": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.6518518527348837
+    },
+    "b2_pendigits": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.5708333333333333
+    },
+    "b2_magictelescope": {
+      "ha": 0.0,
+      "ord2": 0.0,
+      "gauss": 0.24000000059604645
+    }
+  },
+  "order_crossing_ha_max": 0.0,
+  "order_crossing_gauss_mean": 0.46784454325834907,
+  "passed": true
+}

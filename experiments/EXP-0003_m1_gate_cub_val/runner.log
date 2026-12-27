@@ -1,0 +1,40 @@
+2026-12-21 17:26:01 start diffha bin
+2026-12-21 17:57:45 done diffha bin
+2026-12-21 17:57:45 start soft bin
+2026-12-21 18:22:35 done soft bin
+2026-12-21 18:22:35 start random bin
+2026-12-21 18:49:22 done random bin
+2026-12-21 18:49:22 start diffha grad
+2026-12-21 19:18:17 done diffha grad
+2026-12-21 19:18:17 start ub grad
+2026-12-21 19:44:30 done ub grad
+2026-12-21 19:44:30 start hard grad
+2026-12-21 20:03:17 done hard grad
+2026-12-21 20:03:17 start ord2 grad
+2026-12-21 20:28:46 done ord2 grad
+{
+  "p_holm": {
+    "P1": 1.1482200163299336e-05,
+    "P2": 1.0,
+    "P3": 1.0
+  },
+  "passed": {
+    "P1": true,
+    "P2": false,
+    "P3": false
+  },
+  "S1": {
+    "area": {
+      "diff": -0.0054569283927082095,
+      "ci95": [
+        -0.014923299177886333,
+        0.0037056922435362784
+      ],
+      "p": 0.8751124887511249
+    },
+    "accuracy_diff": 0.00917431192660545,
+    "passed": false
+  },
+  "decision": "PIVOT"
+}
+2026-12-21 20:28:49 gate done
