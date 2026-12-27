@@ -2,7 +2,7 @@
 # EXP-0003: seven model/regime runs on CUB val, then the M1 gate. Re-running resumes finished seeds.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-PY=${PY:-/home/linhnt/miniconda3/envs/ARC_torch/bin/python}
+PY=${PY:-python}
 EXP=experiments/EXP-0003_m1_gate_cub_val
 mkdir -p "$EXP/logs"
 for run in diffha:bin soft:bin random:bin diffha:grad ub:grad hard:grad ord2:grad; do

@@ -1,6 +1,6 @@
 #!/bin/bash
 # args: EXPDIR:dataset ... run sequentially; failures are reported and reflected in the exit code
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 rc=0
 for spec in "$@"; do

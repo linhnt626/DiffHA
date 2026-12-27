@@ -1,6 +1,6 @@
 #!/bin/bash
 # EXP-0021 (ADR-0019): ha_gauss + ord2_gauss, kappa in {0.7,1.0,1.5}, 10 Branch-2 datasets. Exit status not masked.
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 EXP=$(ls -d experiments/EXP-0021_*) || exit 1
 rc=0

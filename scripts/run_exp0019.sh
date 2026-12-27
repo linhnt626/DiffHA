@@ -1,6 +1,6 @@
 #!/bin/bash
 # EXP-0019 (ADR-0015): ha_gauss + ord2_gauss on the 10 Branch-2 datasets, same seeds/folds/grid. Exit status not masked.
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 EXP=experiments/EXP-0019_b2_ha_gaussian
 rc=0

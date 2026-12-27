@@ -1,6 +1,6 @@
 #!/bin/bash
 # EXP-0023 (ADR-0023): positive control v2. Exit status not masked.
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 EXP=$(ls -d experiments/EXP-0023_*) || exit 1
 rc=0

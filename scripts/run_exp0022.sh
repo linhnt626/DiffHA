@@ -1,6 +1,6 @@
 #!/bin/bash
 # EXP-0022 (ADR-0021): part A (ha/ord2 re-run with anchors on 10 Branch-2 datasets) + part C (synthetic positive control). Exit status not masked.
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 EXP=$(ls -d experiments/EXP-0022_*) || exit 1
 rc=0

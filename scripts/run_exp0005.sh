@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-PY=${PY:-/home/linhnt/miniconda3/envs/ARC_torch/bin/python}
+PY=${PY:-python}
 EXP=$(ls -d experiments/EXP-0005*)
 for m in ub_l ord2_l; do
   echo "$(date '+%F %T') start $m"

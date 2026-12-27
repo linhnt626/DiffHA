@@ -1,6 +1,6 @@
 #!/bin/bash
 # EXP-0020: do nhay kappa (khám phá) cho ha_gauss/ord2_gauss tren pendigits. kappa=0.5 la EXP-0019. Exit status khong bi che.
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 EXP=experiments/EXP-0020_b2_kappa_sensitivity
 rc=0

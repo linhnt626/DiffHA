@@ -1,6 +1,6 @@
 #!/bin/bash
 # Run Branch-2 EXPs listed as args "EXPDIR:datasetkey" sequentially. Exit status of the last python is not masked.
-PY=/home/linhnt/miniconda3/envs/ARC_torch/bin/python
+PY=${PY:-python}
 cd "$(dirname "$0")/.." || exit 1
 rc=0
 for spec in "$@"; do
