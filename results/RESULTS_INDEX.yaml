@@ -44,7 +44,7 @@ results:
   - EXP-0015
   - EXP-0019
   produced_by: scripts/generate_paper1_artifacts.py
-  sha256: a36d60e215bb9e7792fb606a92f982ff7bfb8ebd5d4cb8624639e12775cfad33
+  sha256: da2ba62dc364ee478b9f0e5b84c57c92fccbc430a368638eaa3b12dd0093ad05
 - id: T3b
   path: results/tables/table3b_branch2_std.tex
   exp:
@@ -92,7 +92,7 @@ results:
   - EXP-0022
   - EXP-0023
   produced_by: scripts/generate_paper1_artifacts.py
-  sha256: 9a640ea447719c64af74900bdf64ef06018fb61432210e8702e24f8b5e46c624
+  sha256: 85b26874970fde7cfbd941042b8d17fde3b57c8d4d763c6a83a32b1c7870a815
 - id: F1
   path: results/figures/fig1_eps_bound.pdf
   exp:

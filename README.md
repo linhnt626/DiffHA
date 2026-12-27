@@ -22,3 +22,5 @@ The experiments were run in an internal git repository; commit hashes recorded i
 MIT (see `LICENSE`). Datasets keep their own licences.
 
 Scripts read the interpreter from the `PY` environment variable (default `python`). The frozen experiment folders keep their original logs and code snapshots unchanged so that their recorded file hashes stay valid; these contain absolute paths of the machine where they were run.
+
+Provenance of numbers: most numbers come from `experiments/*/summary/experiment_summary.json`. The Branch 2 gate statistics (Q1-Q3, order-crossing rates, uniform and ordered-control means) are computed by `scripts/analyze_branch2.py` from the per-run results of the frozen experiments and written to `experiments/analysis_branch2/` and `experiments/EXP-0006_*/analysis/`.

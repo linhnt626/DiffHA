@@ -126,16 +126,16 @@ def b2_rows():
 
 def table3():
     rows = b2_rows()
-    ks = ("ha", "ord2", "uniform", "gauss", "ha_gauss")
-    body = "Dataset & \\multicolumn{5}{c}{Clean acc.} & \\multicolumn{5}{c}{Noisy acc. ($\\sigma{=}0.1$)} & Crossing (Gauss) \\\\\n"
-    body += " & HA & Ord2 & Unif. & Gauss & HA-G & HA & Ord2 & Unif. & Gauss & HA-G & \\\\\n\\midrule\n"
+    ks = ("ha", "ord2", "uniform", "ordfull", "gauss", "ha_gauss")
+    body = "Dataset & \\multicolumn{6}{c}{Clean acc.} & \\multicolumn{6}{c}{Noisy acc. ($\\sigma{=}0.1$)} & Crossing (Gauss) \\\\\n"
+    body += " & HA & Ord2 & Unif. & Ord-f. & Gauss & HA-G & HA & Ord2 & Unif. & Ord-f. & Gauss & HA-G & \\\\\n\\midrule\n"
     for ds, r in rows.items():
         body += (ds.replace("_", "\\_") + " & " + " & ".join(f3(r[k]["clean"]) for k in ks) + " & "
                  + " & ".join(f3(r[k]["n01"]) for k in ks) + f" & {f3(r['gauss']['cr'])} \\\\\n")
     mean = lambda f: np.mean([f(r) for r in rows.values()])
     body += "\\midrule\nMean & " + " & ".join(f3(mean(lambda r, k=k: r[k]["clean"])) for k in ks) + " & " \
         + " & ".join(f3(mean(lambda r, k=k: r[k]["n01"])) for k in ks) + f" & {f3(mean(lambda r: r['gauss']['cr']))} \\\\\n"
-    wtab("table3_branch2_openml.tex", "Branch 2, ten OpenML datasets (5 folds $\\times$ 3 seeds). Unif.\\ is the parameter-free equally spaced partition (the HA initialisation). HA-G is \\texttt{ha\\_gauss} (EXP-0019, post hoc). Last column: order-crossing rate of the free Gaussian; HA, Ord2 and HA-G are all 0.", "tab:b2", body, "lccccccccccc")
+    wtab("table3_branch2_openml.tex", "Branch 2, ten OpenML datasets (5 folds $\\times$ 3 seeds). Unif.\\ is the parameter-free equally spaced partition (the HA initialisation); Ord-f.\\ is the free ordered control with eight anchors per feature. HA-G is \\texttt{ha\\_gauss} (EXP-0019, post hoc). Last column: order-crossing rate of the free Gaussian; HA, Ord2, Ord-f. and HA-G are all 0.", "tab:b2", body, "lcccccccccccccc")
     return [*B2.values(), E19, E1]
 
 def table3b():
@@ -307,6 +307,7 @@ def numbers_tex():
     P1, P2, Pv, Pd = e23["C"]["C1_ha_true"], e23["C"]["C2_ord2_true"], e23["V"], e23["desc"]
     L["PcHaDiff"], L["PcHaLo"], L["PcHaHi"], L["PcHaPholm"], L["PcHaMin"] = pt(P1["mean"]), pt(P1["ci95"][0]), pt(P1["ci95"][1]), f3(P1["p_holm"]), pt(P1["min_dataset_diff"])
     L["PcOrdDiff"], L["PcOrdLo"], L["PcOrdHi"], L["PcOrdPholm"], L["PcOrdMin"] = pt(P2["mean"]), pt(P2["ci95"][0]), pt(P2["ci95"][1]), f3(P2["p_holm"]), pt(P2["min_dataset_diff"])
+    L["PcOrdAbs"], L["PcOrdMinAbs"] = f"{abs(P2['mean'])*100:.1f}", f"{abs(P2['min_dataset_diff'])*100:.1f}"
     L["PcValHA"], L["PcValOrd"], L["PcValThr"], L["PcCeil"] = f3(Pv["ha_true_right_family_mean"]), f3(Pv["ord2_true_right_family_mean"]), f3(Pv["threshold"]), f3(Pv["bayes_ceiling"])
     L["PcAccOrdOnHA"], L["PcAccHAOnOrd"] = f3(Pd["acc_means"]["ha"]["ord2"]), f3(Pd["acc_means"]["ord2"]["ha"])
     L["PcRmsRight"] = f3((Pd["anchor_rms_med"]["ha"]["ha"] + Pd["anchor_rms_med"]["ord2"]["ord2"]) / 2)
