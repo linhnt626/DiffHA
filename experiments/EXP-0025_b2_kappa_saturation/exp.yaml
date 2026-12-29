@@ -1,0 +1,23 @@
+id: "EXP-0025"
+title: "b2_kappa_saturation"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "Độ chính xác nhiễu của ha_gauss/ord2_gauss còn tăng theo κ đến 3.0 hay bão hoà?"
+falsification: "Bão hoà nếu |acc(3.0)-acc(2.0)| <= 0.3 điểm và không tăng đơn điệu ở hai mức cuối; ngược lại quét chưa bão hoà. Xem docs/design/stage9_exp0024_0027_tmlr.md (ADR-0027)."
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [b2_wdbc, b2_diabetes, b2_segment, b2_page_blocks, b2_waveform_5000, b2_spambase, b2_wall_robot_navigation, b2_satimage, b2_pendigits, b2_magictelescope]
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0025.sh"
+compute:
+  where: "local CPU (40 core)"
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: "acc nhiễu σ=0.1 theo κ ∈ {2.0,2.5,3.0} (nối 0.7-1.5 của EXP-0021); ha_gauss vs gauss tự do và vs ord2_gauss tại κ* chọn theo validation, Holm 2"
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0025
+conclusion: "Chưa bão hoà: acc nhiễu ha_gauss 86.39/86.67/86.74 ở κ=2.0/2.5/3.0 (+0.35 điểm giữa 2.0 và 3.0, vẫn tăng). κ*=3.0 theo validation (biên lưới). Tại κ*: ha_gauss hơn Gaussian tự do +1.65 điểm [0.81, 2.70] (p Holm 0.004) nhưng bằng ord2_gauss (0.00 [-0.29, 0.30]). Lợi ích đến từ độ rộng khoá thứ tự, không phải cấu trúc HA. Xem README, ADR-0028."

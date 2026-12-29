@@ -1,0 +1,16 @@
+% Tu dong sinh boi scripts/generate_paper1_artifacts.py — khong sua tay.
+\begin{table}[t]
+\centering\small
+\caption{Detection curve of the audit (EXP-0026, synthetic, HA truth). RMS: smallest distance between the HA anchors and the best \texttt{Ord2} anchors. Difference: HA minus \texttt{Ord2}, clean accuracy in points, mean over 10 datasets with 95\% bootstrap interval. Sets: datasets in which HA wins on its own (seed-paired one-sided Wilcoxon, $p<0.05$). Holm: one-sided Wilcoxon over datasets, adjusted over four levels.}\label{tab:mde}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{ccccc}
+\toprule
+RMS & $\alpha$ & HA $-$ \texttt{Ord2} [95\% CI] & Sets & Holm $p$ \\
+\midrule
+0.02 & 0.533 & +0.21 [+0.16, +0.27] & 6/10 & 0.004 \\
+0.04 & 0.653 & +0.63 [+0.52, +0.76] & 10/10 & 0.004 \\
+0.06 & 0.739 & +0.97 [+0.90, +1.04] & 10/10 & 0.004 \\
+0.08 & 0.814 & +9.63 [+8.66, +10.48] & 10/10 & 0.004 \\
+\bottomrule
+\end{tabular}}
+\end{table}

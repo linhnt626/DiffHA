@@ -1,0 +1,23 @@
+id: "EXP-0027"
+title: "b3_shared_classifier"
+hypothesis: "H3.1"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: ""                        # câu hỏi cụ thể thí nghiệm trả lời
+falsification: ""                   # kết quả nào bác bỏ giả thuyết
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [b3_uci_har, b3_mice_protein]
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0027.sh"
+compute:
+  where: "local CPU (40 core)"
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: []
+metrics:
+  primary: ""
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0027
+conclusion: "Trên bộ phân lớp chung G1 và G2 vẫn trượt (F_HA không hơn F_Ord2, entropy dự đoán hay LAC). Độ rộng đoạn làm tập nhỏ hơn entropy phân hoạch ~1 lớp trên Mice nhưng không hơn LAC. Xem README, ADR-0028."                      # điền khi finished/failed/abandoned (kể cả kết quả âm)

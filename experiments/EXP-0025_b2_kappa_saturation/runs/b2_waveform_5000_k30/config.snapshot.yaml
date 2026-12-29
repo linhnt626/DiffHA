@@ -1,0 +1,38 @@
+{
+  "dataset": "b2_waveform_5000",
+  "seeds": 3,
+  "folds": 5,
+  "variants": [
+    "ha_gauss",
+    "ord2_gauss"
+  ],
+  "refs": false,
+  "grid": [
+    [
+      0.003,
+      50
+    ],
+    [
+      0.003,
+      200
+    ],
+    [
+      0.01,
+      50
+    ],
+    [
+      0.01,
+      200
+    ]
+  ],
+  "sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "adr": "ADR-0027",
+  "kappa": 3.0,
+  "save_anchors": false,
+  "scaler": "quantile",
+  "data_dir": "/home/linhnt/sb_share/code/ARC_Diff_HA/projects/DiffHA/data/raw"
+}

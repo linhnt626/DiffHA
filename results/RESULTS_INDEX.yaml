@@ -67,6 +67,19 @@ results:
   - EXP-0018
   produced_by: scripts/generate_paper1_artifacts.py
   sha256: ab3a46167ee80cc733eb6a8ef1abcc31cc06002a7fd1c7c20e1eb69ba7d7c8c9
+- id: T5
+  path: results/tables/table5_mde.tex
+  exp:
+  - EXP-0026
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: a99219d8a5fd53078fd8d8258628f0dce178af22c85daab7adb381c4b6f6bf0b
+- id: T6
+  path: results/tables/table6_kappa.tex
+  exp:
+  - EXP-0021
+  - EXP-0025
+  produced_by: scripts/generate_paper1_artifacts.py
+  sha256: c5b6494d72c4b376239ec6f63b41bc9ebb06543dc727f3f7e95bf573ec9fdb39
 - id: N1
   path: results/numbers.tex
   exp:
@@ -91,8 +104,13 @@ results:
   - EXP-0021
   - EXP-0022
   - EXP-0023
+  - EXP-0024
+  - EXP-0025
+  - EXP-0026
+  - EXP-0027
+  - EXP-0028
   produced_by: scripts/generate_paper1_artifacts.py
-  sha256: 85b26874970fde7cfbd941042b8d17fde3b57c8d4d763c6a83a32b1c7870a815
+  sha256: 2c58245c6f2c5ee154e4ce202cb4a29c7999e3c6bf9f2e5a75020aee1977bd57
 - id: F1
   path: results/figures/fig1_eps_bound.pdf
   exp:
@@ -161,3 +179,24 @@ results:
   exp: []
   produced_by: scripts/generate_paper1_artifacts.py
   sha256: 4d15e633212a060b6ca517baa15e2e70344ee24615c365fff58fe8229ba15111
+- id: D1
+  path: results/exp0028_rms_to_ha.json
+  exp:
+  - EXP-0028
+  produced_by: scripts/exp0028_rms_to_ha.py
+  sha256: f718ccb820f44ccdb9459107da9b2dea9866ef4a36cf4a19dcb591064c4bb54e
+- id: D2
+  path: experiments/analysis_branch2/m2_analysis.json
+  exp:
+  - EXP-0006
+  - EXP-0007
+  - EXP-0008
+  - EXP-0009
+  - EXP-0010
+  - EXP-0011
+  - EXP-0012
+  - EXP-0013
+  - EXP-0014
+  - EXP-0015
+  produced_by: scripts/analyze_branch2.py
+  sha256: b70c93223f386703d9b044b379166fe9cada86c589f7d9a33ee8c204f7c7effe

@@ -1,0 +1,23 @@
+id: "EXP-0028"
+title: "Sàn phát hiện và đối chứng âm cho đường cong độ nhạy"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "Audit có phát hiện HA dưới 0.02 RMS (0.005, 0.01) không, và có tạo dương giả khi chân lý là Ord2 hoặc cách đều?"
+falsification: "Nếu g0 hoặc g3 qua Holm HA>Ord2 thì audit có dương giả. Xem docs/design/stage9_exp0028_mde_floor.md (ADR-0029)."
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: []                      # id trong data/DATA_MANIFEST.yaml
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: ""                    # vd scripts/train.py --config ...
+compute:
+  where: ""                         # local | hpc
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: []
+metrics:
+  primary: ""
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0028
+conclusion: "Không mức nào dưới 0.02 RMS cho HA>Ord2; ở 0.005 và 0.01 Ord2 hơn HA (-0.26, -0.14 điểm). Chân lý Ord2: Ord2 hơn HA 0.27 điểm (p 0.002, 9/10 tập). Chân lý cách đều: không khác (+0.10, p Holm 0.33). Không dương giả. MDE trong (0.01, 0.02] RMS. Xem ADR-0030."

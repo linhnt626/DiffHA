@@ -32,7 +32,9 @@ E20 = "EXP-0020_b2_kappa_sensitivity"
 E21 = "EXP-0021_b2_kappa_wide"
 E22 = "EXP-0022_b2_equivalence_sensitivity"
 E23 = "EXP-0023_positive_control_v2"
-ALL_EXP = [E1, E3, E4, E5, *B2.values(), E16, E17, E18, E19, E20, E21, E22, E23]
+E24, E25, E26, E27 = "EXP-0024_b2_scaler_robustness", "EXP-0025_b2_kappa_saturation", "EXP-0026_b2_mde_curve", "EXP-0027_b3_shared_classifier"
+E28 = "EXP-0028_b2_mde_floor"
+ALL_EXP = [E1, E3, E4, E5, *B2.values(), E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28]
 INTERV_X = [0, 7, 14, 21, 28]          # so nhom thuoc tinh duoc sua (29 diem: 0..28)
 
 def load(e):
@@ -298,6 +300,7 @@ def numbers_tex():
     L["OrdFullClean"], L["OrdFullNoisy"] = f3(np.mean([r["ordfull"]["clean"] for r in _rows.values()])), f3(np.mean([r["ordfull"]["n01"] for r in _rows.values()]))
     L["UniClean"], L["UniNoisy"] = f3(np.mean([r["uniform"]["clean"] for r in _rows.values()])), f3(np.mean([r["uniform"]["n01"] for r in _rows.values()]))
     L["EqNoMax"] = f"{Bq['B2_noisy01']['max_abs_d']*100:.2f}"
+    L["EqClMax"] = f"{Bq['B1_clean']['max_abs_d']*100:.2f}"
     L["AncDisp"], L["RepHaOrd"], L["RepOrdHa"], L["AnaSup"] = f3(As["disp_med_ha"]), f3(As["rep_ha_to_ord2_med"]), f3(As["rep_ord2_to_ha_med"]), f3(As["analytic_ha_to_ord2_sup"])
     L["CtlHAdiff"], L["CtlOrdDiff"] = pt(Cq["C1_ha_true"]["mean"]), pt(Cq["C2_ord2_true"]["mean"])
     L["CtlAccHA"], L["CtlAccOrdOnHA"], L["CtlCeil"] = f3(Cq["recovery"]["ha"]["acc_ha"]), f3(Cq["recovery"]["ha"]["acc_ord2"]), f3(Cq["bayes_ceiling"])
@@ -313,10 +316,74 @@ def numbers_tex():
     L["PcRmsRight"] = f3((Pd["anchor_rms_med"]["ha"]["ha"] + Pd["anchor_rms_med"]["ord2"]["ord2"]) / 2)
     L["PcRmsWrongOrd"], L["PcRmsWrongHA"] = f3(Pd["anchor_rms_med"]["ha"]["ord2"]), f3(Pd["anchor_rms_med"]["ord2"]["ha"])
     L["PcUniHa"], L["PcUniOrd"] = pt(np.mean(Pd["ha_minus_uniform_on_ha_true"])), pt(np.mean(Pd["ha_minus_uniform_on_ord2_true"]))
+
+    # ---- EXP-0024..0027 (ADR-0027, post hoc; TMLR additions)
+    e24, e25, e26, e27 = load(E24), load(E25), load(E26), load(E27)
+    e28 = load(E28)
+    for sc, tag in (("minmax", "Mm"), ("robust", "Rb")):
+        for m, mt in (("clean", "Cl"), ("n01", "No")):
+            q = e24["tost"][f"{sc}|{m}"]
+            L[f"Sc{tag}{mt}Diff"], L[f"Sc{tag}{mt}Lo"], L[f"Sc{tag}{mt}Hi"] = pt(q["mean"]), pt(q["ci95"][0]), pt(q["ci95"][1])
+            L[f"Sc{tag}{mt}Ph"], L[f"Sc{tag}{mt}Max"] = f3(q["p_tost_holm"]), f"{q['max_abs_d']*100:.1f}"
+        L[f"Sc{tag}UniNo"] = pt(e24["desc"][sc]["ha_minus_uniform"]["n01"][0])
+        L[f"Sc{tag}UniNoLo"], L[f"Sc{tag}UniNoHi"] = pt(e24["desc"][sc]["ha_minus_uniform"]["n01"][1][0]), pt(e24["desc"][sc]["ha_minus_uniform"]["n01"][1][1])
+        L[f"Sc{tag}MinSup"] = f3(min(e24["superiority"][f"{sc}|{m}"]["p_holm"] for m in ("clean", "n01")))
+    kc = e25["curve"]
+    for kv, tag in (("2.0", "TwoZero"), ("2.5", "TwoFive"), ("3.0", "ThreeZero")):
+        L["KapNo" + tag] = f"{kc[kv]['ha_gauss']['n01']*100:.2f}"
+    L["KapDelta"] = f"{(kc['3.0']['ha_gauss']['n01'] - kc['2.0']['ha_gauss']['n01'])*100:.2f}"
+    for key, nm in (("ha_gauss_minus_gauss_n01", "KapGauss"), ("ha_gauss_minus_ord2_gauss_n01", "KapOrd")):
+        v = e25[key]; L[nm + "Diff"], L[nm + "Lo"], L[nm + "Hi"], L[nm + "Ph"] = pt(v["mean"]), pt(v["ci95"][0]), pt(v["ci95"][1]), f3(v["p_holm"])
+    for lvl, tag in zip(("0.02", "0.04", "0.06", "0.08"), ("A", "B", "C", "D")):
+        r = e26["levels"][lvl]
+        L["Mde" + tag + "Rms"], L["Mde" + tag + "Diff"], L["Mde" + tag + "Lo"], L["Mde" + tag + "Hi"] = lvl, pt(r["diff_mean"]), pt(r["diff_ci95"][0]), pt(r["diff_ci95"][1])
+        L["Mde" + tag + "Abs"], L["Mde" + tag + "Pow"], L["Mde" + tag + "Ph"] = f"{r['diff_mean']*100:.2f}", f"{int(round(r['power_sets']*10))}", f3(r["p_holm"])
+    L["MdeVal"] = f3(e26["levels"]["0.02"]["ha_mean"])
+    for g, tag in (("g0", "OrdT"), ("g1", "FloorA"), ("g2", "FloorB"), ("g3", "UniT")):
+        r = e28["groups"][g]
+        L["Fl" + tag + "Diff"], L["Fl" + tag + "Lo"], L["Fl" + tag + "Hi"] = [s.replace("-", "$-$") for s in (f"{r['diff_mean']*100:+.2f}", f"{r['diff_ci95'][0]*100:+.2f}", f"{r['diff_ci95'][1]*100:+.2f}")]
+        L["Fl" + tag + "Ph"], L["Fl" + tag + "Fav"] = f3(r["p_holm_ha_gt"]), f"{r['n_sets_ha_better']}"
+        L["Fl" + tag + "Pord"] = f3(r["p_ord2_gt_ha"])
+    L["Mde" + "DOrd"], L["MdeCOrd"] = f"{e26['levels']['0.08']['ord2_mean']:.3f}", f"{e26['levels']['0.06']['ord2_mean']:.3f}"
+    L["MdeDHa"], L["MdeCHa"] = f"{e26['levels']['0.08']['ha_mean']:.3f}", f"{e26['levels']['0.06']['ha_mean']:.3f}"
+    rh = json.loads((ROOT / "results" / "exp0028_rms_to_ha.json").read_text())
+    for g, tag in (("g0", "OrdT"), ("g1", "FloorA"), ("g2", "FloorB"), ("g3", "UniT")):
+        L["Fl" + tag + "RmsHa"], L["Fl" + tag + "RmsOrd"] = f"{rh[g]['rms_to_ha']:.3f}", f"{rh[g]['rms_to_ord2']:.3f}"
+    sg = lambda x, d=3: f"{x:+.{d}f}".replace("-", "$-$")
+    for ds, dn in (("b3_uci_har", "Har"), ("b3_mice_protein", "Mice")):
+        r = e27["results"][ds]
+        for c, cn in (("ha", "H"), ("ord2", "O")):
+            for key, nm in ((f"{c}: F_HA - F_Ord2", "AucOrd"), (f"{c}: F_HA - predictive entropy", "AucEnt")):
+                g = r["G1"][key]; L[f"Sh{dn}{cn}{nm}"], L[f"Sh{dn}{cn}{nm}Lo"], L[f"Sh{dn}{cn}{nm}Hi"] = sg(g["diff"]), sg(g["ci95"][0]), sg(g["ci95"][1])
+            for al in (("0.2",) if dn == "Har" else ("0.1", "0.2")):
+                at = {"0.1": "ZeroOne", "0.2": "ZeroTwo"}[al]
+                for key, nm in ((f"{c}|{al}: norm_F_HA - LAC", "SzLac"), (f"{c}|{al}: norm_F_HA - norm_F_Ord2", "SzOrd"), (f"{c}|{al}: norm_F_HAwidth - norm_F_HA(entropy)", "SzWid"), (f"{c}|{al}: norm_F_HAwidth - LAC", "SzWidLac")):
+                    g = r["G2"][key]; L[f"Sh{dn}{cn}{nm}{at}"], L[f"Sh{dn}{cn}{nm}{at}Lo"], L[f"Sh{dn}{cn}{nm}{at}Hi"] = sg(g["diff"], 2), sg(g["ci95"][0], 2), sg(g["ci95"][1], 2)
     txt = "% Tu dong sinh boi scripts/generate_paper1_artifacts.py — khong sua tay.\n"
     txt += "".join(f"\\newcommand{{\\{k}}}{{{v}}}\n" for k, v in L.items())
     (ROOT / "results" / "numbers.tex").write_text(txt)
-    return [E1, E3, E4, E5, *B2.values(), E16, E18, E19, E20, E21, E22, E23]
+    return [E1, E3, E4, E5, *B2.values(), E16, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28]
+
+
+# ---------------------------------------------------------------- Bang 5-6 (EXP-0026, EXP-0025)
+def table5():
+    e = load(E26); rows = ""
+    for lvl in ("0.02", "0.04", "0.06", "0.08"):
+        r = e["levels"][lvl]
+        rows += f"{lvl} & {r['alpha']:.3f} & {r['diff_mean']*100:+.2f} [{r['diff_ci95'][0]*100:+.2f}, {r['diff_ci95'][1]*100:+.2f}] & {int(round(r['power_sets']*10))}/10 & {pv(r['p_holm'])} \\\\\n".replace("-", "$-$")
+    wtab("table5_mde.tex", "Detection curve of the audit (EXP-0026, synthetic, HA truth). RMS: smallest distance between the HA anchors and the best \\texttt{Ord2} anchors. Difference: HA minus \\texttt{Ord2}, clean accuracy in points, mean over 10 datasets with 95\\% bootstrap interval. Sets: datasets in which HA wins on its own (seed-paired one-sided Wilcoxon, $p<0.05$). Holm: one-sided Wilcoxon over datasets, adjusted over four levels.", "tab:mde", rows,
+         "cccrr".replace("cccrr", "ccccc") if False else "ccccc")
+    (TAB / "table5_mde.tex").write_text((TAB / "table5_mde.tex").read_text().replace("\\toprule\n", "\\toprule\nRMS & $\\alpha$ & HA $-$ \\texttt{Ord2} [95\\% CI] & Sets & Holm $p$ \\\\\n\\midrule\n", 1))
+    return [E26]
+
+def table6():
+    e = load(E25); rows = ""
+    for kv in ("0.7", "1.0", "1.5", "2.0", "2.5", "3.0"):
+        c = e["curve"][kv]
+        rows += f"{kv} & {c['ha_gauss']['n01']*100:.2f} & {c['ord2_gauss']['n01']*100:.2f} & {c['ha_gauss']['clean']*100:.2f} & {c['ord2_gauss']['clean']*100:.2f} \\\\\n"
+    wtab("table6_kappa.tex", "Width of the locked Gaussian ($\\kappa$): mean accuracy over ten datasets (\\%). $\\kappa\\le1.5$ from EXP-0021, $\\kappa\\ge2.0$ from EXP-0025. Noisy: $\\sigma=0.1$.", "tab:kappa", rows, "ccccc")
+    (TAB / "table6_kappa.tex").write_text((TAB / "table6_kappa.tex").read_text().replace("\\toprule\n", "\\toprule\n$\\kappa$ & HA-Gauss noisy & Ord2-Gauss noisy & HA-Gauss clean & Ord2-Gauss clean \\\\\n\\midrule\n", 1))
+    return [E21, E25]
 
 # ---------------------------------------------------------------- Chinh
 def main():
@@ -325,7 +392,8 @@ def main():
     TAB.mkdir(parents=True, exist_ok=True); FIG.mkdir(parents=True, exist_ok=True)
     setup()
     items = [("T1", "tables/table1_gates.tex", table1()), ("T2", "tables/table2_branch1_cub.tex", table2()),
-             ("T3", "tables/table3_branch2_openml.tex", table3()), ("T3b", "tables/table3b_branch2_std.tex", table3b()), ("T4", "tables/table4_branch3.tex", table4())]
+             ("T3", "tables/table3_branch2_openml.tex", table3()), ("T3b", "tables/table3b_branch2_std.tex", table3b()), ("T4", "tables/table4_branch3.tex", table4()),
+             ("T5", "tables/table5_mde.tex", table5()), ("T6", "tables/table6_kappa.tex", table6())]
     fig1(); fig2(); fig3(); fig4()
     items.append(("N1", "numbers.tex", numbers_tex()))
     items += [("F1", "figures/fig1_eps_bound.pdf", [E1]), ("F2", "figures/fig2_intervention.pdf", [E4, E5]),
@@ -336,6 +404,9 @@ def main():
         if path.endswith(".pdf"):
             svg = path[:-4] + ".svg"
             res.append({"id": rid + "s", "path": "results/" + svg, "exp": sorted({x.split("_")[0] for x in exps}), "produced_by": SELF, "sha256": sha(ROOT / "results" / svg)})
+    # nguon so lieu phu tro (khong phai bang/hinh): dang ky de truy duoc
+    res.append({"id": "D1", "path": "results/exp0028_rms_to_ha.json", "exp": ["EXP-0028"], "produced_by": "scripts/exp0028_rms_to_ha.py", "sha256": sha(ROOT / "results" / "exp0028_rms_to_ha.json")})
+    res.append({"id": "D2", "path": "experiments/analysis_branch2/m2_analysis.json", "exp": [f"EXP-{i:04d}" for i in range(6, 16)], "produced_by": "scripts/analyze_branch2.py", "sha256": sha(ROOT / "experiments" / "analysis_branch2" / "m2_analysis.json")})
     (ROOT / "results" / "RESULTS_INDEX.yaml").write_text(
         "# Mỗi bảng/hình dùng trong paper. Tự sinh bởi scripts/generate_paper1_artifacts.py (sha256 tính từ file).\n"
         "# F4 là minh họa lý thuyết từ công thức SQM (exp rỗng), không phải kết quả thí nghiệm.\n"

@@ -1,0 +1,39 @@
+{
+  "dataset": "m1_4",
+  "seeds": 3,
+  "folds": 5,
+  "variants": [
+    "ha",
+    "ord2",
+    "uniform"
+  ],
+  "refs": false,
+  "grid": [
+    [
+      0.003,
+      50
+    ],
+    [
+      0.003,
+      200
+    ],
+    [
+      0.01,
+      50
+    ],
+    [
+      0.01,
+      200
+    ]
+  ],
+  "sigmas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "adr": "ADR-0027",
+  "kappa": 0.5,
+  "save_anchors": true,
+  "scaler": "quantile",
+  "data_dir": "data/processed/synth_b2v3"
+}

@@ -1,0 +1,244 @@
+g0 {'name': 'Ord2 truth', 'anchors': [0.13485, 0.22458, 0.34987, 0.5, 0.65013, 0.77542, 0.86515], 'min_rms_to_ord2': 1.0252650970442072e-10, 'level': 0}
+g1 {'name': 'interp d=0.005 lam=0.2500', 'anchors': [0.12843, 0.22684, 0.35629, 0.5, 0.64371, 0.77316, 0.87157], 'min_rms_to_ord2': 0.0049999999999999776, 'level': 1}
+g2 {'name': 'interp d=0.01 lam=0.5000', 'anchors': [0.122, 0.2291, 0.36271, 0.5, 0.63729, 0.7709, 0.878], 'min_rms_to_ord2': 0.009999999999999943, 'level': 2}
+g3 {'name': 'Uniform truth', 'anchors': [0.07143, 0.21429, 0.35714, 0.5, 0.64286, 0.78571, 0.92857], 'min_rms_to_ord2': 0.025810892037015837, 'level': 3}
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.2s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v0_0: 15 runs, 81s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v0_1: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.1min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v0_2: 15 runs, 86s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.2s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v0_3: 15 runs, 81s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   60.0s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v0_4: 15 runs, 84s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.9s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v0_5: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v0_6: 15 runs, 82s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.6s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v0_7: 15 runs, 82s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.5min finished
+v0_8: 15 runs, 88s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.2min remaining:  3.3min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.3min remaining:  1.1min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.9s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.5min finished
+v0_9: 15 runs, 90s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.2s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_0: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_1: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   58.0s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_2: 15 runs, 78s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_3: 15 runs, 81s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.4s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.2s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_4: 15 runs, 79s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_5: 15 runs, 79s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_6: 15 runs, 75s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.2min remaining:  3.3min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.1min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.5s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v1_7: 15 runs, 83s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   57.0s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.1min remaining:   16.9s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_8: 15 runs, 78s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   58.3s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.9s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v1_9: 15 runs, 76s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.5s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.9s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v2_0: 15 runs, 79s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.7s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v2_1: 15 runs, 79s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   56.1s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.1min remaining:   17.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.2min finished
+v2_2: 15 runs, 74s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   57.6s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.6s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v2_3: 15 runs, 76s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.3s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.8s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v2_4: 15 runs, 83s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.5s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v2_5: 15 runs, 84s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v2_6: 15 runs, 80s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.9s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v2_7: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   58.1s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.8s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.2min finished
+v2_8: 15 runs, 73s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.1min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.5s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.6s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v2_9: 15 runs, 76s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.0s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v3_0: 15 runs, 85s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   59.1s remaining:  2.7min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   57.4s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v3_1: 15 runs, 84s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:   58.2s remaining:  2.7min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   55.5s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.5s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v3_2: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.8s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.8s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v3_3: 15 runs, 82s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.2s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v3_4: 15 runs, 79s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  2.9min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.9s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.5s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v3_5: 15 runs, 79s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.1min remaining:  3.0min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.3s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v3_6: 15 runs, 78s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   59.7s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   18.1s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.3min finished
+v3_7: 15 runs, 77s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.2min remaining:  3.2min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.2min remaining:  1.0min
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.3min remaining:   19.3s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.4min finished
+v3_8: 15 runs, 83s
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+[Parallel(n_jobs=20)]: Done   4 out of  15 | elapsed:  1.0min remaining:  2.8min
+[Parallel(n_jobs=20)]: Done   8 out of  15 | elapsed:  1.1min remaining:   56.7s
+[Parallel(n_jobs=20)]: Done  12 out of  15 | elapsed:  1.2min remaining:   17.4s
+[Parallel(n_jobs=20)]: Done  15 out of  15 | elapsed:  1.2min finished
+v3_9: 15 runs, 74s

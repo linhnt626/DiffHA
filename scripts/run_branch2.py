@@ -24,7 +24,7 @@ VARIANTS = ("ha", "ord2", "gauss", "uniform", "ordfull")
 GRID = list(itertools.product((3e-3, 1e-2), (50, 200)))
 
 
-def one_task(csv: str, seed: int, fold: int, variants: tuple = VARIANTS, refs: bool = True, kappa: float = 0.5, save_anchors: bool = False) -> dict:
+def one_task(csv: str, seed: int, fold: int, variants: tuple = VARIANTS, refs: bool = True, kappa: float = 0.5, save_anchors: bool = False, scaler: str = "quantile") -> dict:
     import torch
     from sklearn.metrics import f1_score
     from sklearn.model_selection import StratifiedKFold, train_test_split
@@ -37,8 +37,13 @@ def one_task(csv: str, seed: int, fold: int, variants: tuple = VARIANTS, refs: b
     tr_idx, te_idx = list(StratifiedKFold(5, shuffle=True, random_state=seed).split(X, y))[fold]
     Xtr0, ytr0, Xte, yte = X[tr_idx], y[tr_idx], X[te_idx], y[te_idx]
     Xtr, Xva, ytr, yva = train_test_split(Xtr0, ytr0, test_size=0.25, stratify=ytr0, random_state=seed * 10 + fold)
-    q = QuantileTransformer(n_quantiles=min(200, len(Xtr)), output_distribution="uniform").fit(Xtr)
-    Xtr, Xva, Xte = (q.transform(a).astype(np.float32) for a in (Xtr, Xva, Xte))
+    if scaler == "quantile":
+        q = QuantileTransformer(n_quantiles=min(200, len(Xtr)), output_distribution="uniform").fit(Xtr)
+        Xtr, Xva, Xte = (q.transform(a).astype(np.float32) for a in (Xtr, Xva, Xte))
+    else:  # EXP-0024: skew-preserving scalers fit on train only, val/test clipped into [0, 1]
+        lo, hi = (Xtr.min(0), Xtr.max(0)) if scaler == "minmax" else (np.percentile(Xtr, 1, axis=0), np.percentile(Xtr, 99, axis=0))
+        span = np.where(hi - lo > 0, hi - lo, 1.0)
+        Xtr, Xva, Xte = (np.clip((a - lo) / span, 0.0, 1.0).astype(np.float32) for a in (Xtr, Xva, Xte))
     nf, nc = X.shape[1], int(y.max()) + 1
     out: dict = {"seed": seed, "fold": fold, "n_train": len(ytr), "n_test": len(yte)}
     Xt_t, yt_t = torch.as_tensor(Xte), torch.as_tensor(yte)
@@ -110,6 +115,7 @@ def main() -> None:
     ap.add_argument("--kappa", type=float, default=0.5, help="sigma = kappa * min gap, only for ha_gauss/ord2_gauss (EXP-0020 sweeps it)")
     ap.add_argument("--save-anchors", action="store_true", help="store learned anchors per feature (EXP-0022)")
     ap.add_argument("--data-dir", type=Path, default=ROOT / "data" / "raw", help="directory of <dataset>.csv")
+    ap.add_argument("--scaler", choices=("quantile", "minmax", "robust"), default="quantile", help="EXP-0024: input scaling into [0,1]")
     ap.add_argument("--tag", default="main", help="run directory suffix: <dataset>_<tag>")
     a = ap.parse_args()
     run = a.out / f"{a.dataset}_{a.tag}"
@@ -117,13 +123,13 @@ def main() -> None:
     write_run_meta(run, repo_dir=ROOT)
     (run / "config.snapshot.yaml").write_text(json.dumps(
         {"dataset": a.dataset, "seeds": a.seeds, "folds": 5, "variants": a.variants, "refs": not a.no_refs, "grid": GRID, "sigmas": SIGMAS,
-         "adr": a.adr, "kappa": a.kappa, "save_anchors": a.save_anchors, "data_dir": str(a.data_dir)}, indent=2))
+         "adr": a.adr, "kappa": a.kappa, "save_anchors": a.save_anchors, "scaler": a.scaler, "data_dir": str(a.data_dir)}, indent=2))
     csv = str(a.data_dir / f"{a.dataset}.csv")
     todo = [(s, f) for s in range(a.seeds) for f in range(5) if not (run / "tasks" / f"s{s}_f{f}.json").exists()]
     t0 = time.time()
 
     def work(s, f):
-        r = one_task(csv, s, f, tuple(a.variants), not a.no_refs, a.kappa, a.save_anchors)
+        r = one_task(csv, s, f, tuple(a.variants), not a.no_refs, a.kappa, a.save_anchors, a.scaler)
         (run / "tasks" / f"s{s}_f{f}.json").write_text(json.dumps(r))
         return r
     Parallel(n_jobs=a.jobs, verbose=5)(delayed(work)(s, f) for s, f in todo)

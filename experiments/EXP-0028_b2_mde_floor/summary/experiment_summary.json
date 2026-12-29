@@ -1,0 +1,107 @@
+{
+ "protocol": "ADR-0029",
+ "groups": {
+  "g0": {
+   "name": "Ord2 truth",
+   "rms_to_ord2": 1.0252650970442072e-10,
+   "valid": true,
+   "ha_mean": 0.9744833374023436,
+   "ord2_mean": 0.9772250032424928,
+   "uniform_mean": 0.9717000023523965,
+   "diff_mean": -0.0027416658401489325,
+   "diff_ci95": [
+    -0.003566670427719719,
+    -0.0018916638692220377
+   ],
+   "n_sets_ha_better": 1,
+   "p_ha_gt_ord2": 0.9990234375,
+   "p_ord2_gt_ha": 0.001953125,
+   "power_ha_gt": 0.0,
+   "power_ord2_gt": 0.8,
+   "oracle_mismatch": 0.0007,
+   "p_holm_ha_gt": 1.0
+  },
+  "g1": {
+   "name": "interp d=0.005 lam=0.2500",
+   "rms_to_ord2": 0.0049999999999999776,
+   "valid": true,
+   "ha_mean": 0.9773750046888988,
+   "ord2_mean": 0.979933336575826,
+   "uniform_mean": 0.9739833347002664,
+   "diff_mean": -0.0025583318869272786,
+   "diff_ci95": [
+    -0.0033499995867411264,
+    -0.0016916632652282271
+   ],
+   "n_sets_ha_better": 1,
+   "p_ha_gt_ord2": 0.9990234375,
+   "p_ord2_gt_ha": 0.001953125,
+   "power_ha_gt": 0.0,
+   "power_ord2_gt": 0.6,
+   "oracle_mismatch": 0.0182,
+   "p_holm_ha_gt": 1.0
+  },
+  "g2": {
+   "name": "interp d=0.01 lam=0.5000",
+   "rms_to_ord2": 0.009999999999999943,
+   "valid": true,
+   "ha_mean": 0.9772833371162415,
+   "ord2_mean": 0.9787166686852773,
+   "uniform_mean": 0.9710083341598512,
+   "diff_mean": -0.001433331569035834,
+   "diff_ci95": [
+    -0.0022999978164831877,
+    -0.0006166664759318041
+   ],
+   "n_sets_ha_better": 1,
+   "p_ha_gt_ord2": 0.9970703125,
+   "p_ord2_gt_ha": 0.0048828125,
+   "power_ha_gt": 0.0,
+   "power_ord2_gt": 0.4,
+   "oracle_mismatch": 0.0357,
+   "p_holm_ha_gt": 1.0
+  },
+  "g3": {
+   "name": "Uniform truth",
+   "rms_to_ord2": 0.025810892037015837,
+   "valid": true,
+   "ha_mean": 0.9755250056584677,
+   "ord2_mean": 0.9745250058174133,
+   "uniform_mean": 0.9728583347797393,
+   "diff_mean": 0.0009999998410542665,
+   "diff_ci95": [
+    -0.00025833487510681377,
+    0.0022000026702880485
+   ],
+   "n_sets_ha_better": 6,
+   "p_ha_gt_ord2": 0.08203125,
+   "p_ord2_gt_ha": 0.935546875,
+   "power_ha_gt": 0.3,
+   "power_ord2_gt": 0.1,
+   "oracle_mismatch": 0.079,
+   "p_holm_ha_gt": 0.328125
+  }
+ },
+ "detected_groups": [],
+ "false_positive_groups": [],
+ "reading": "MDE in (0.01, 0.02]",
+ "exp0026_oracle": {
+  "0.02": {
+   "observed_diff": 0.0021000007788340323,
+   "oracle_mismatch": 0.0725
+  },
+  "0.04": {
+   "observed_diff": 0.006341668367385878,
+   "oracle_mismatch": 0.1513
+  },
+  "0.06": {
+   "observed_diff": 0.009650004307429016,
+   "oracle_mismatch": 0.21895
+  },
+  "0.08": {
+   "observed_diff": 0.09630833943684897,
+   "oracle_mismatch": 0.2815
+  }
+ },
+ "note": "oracle_mismatch = min over Ord2 of label-mismatch mass, upper bound on achievable HA-Ord2 accuracy gap"
+}

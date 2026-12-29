@@ -1,0 +1,23 @@
+id: "EXP-0024"
+title: "b2_scaler_robustness"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "HA và Ord2 còn tương đương trong ±0.5 điểm khi quantile transform được thay bằng Min-Max hoặc Robust (giữ độ lệch)?"
+falsification: "HA > Ord2 qua Wilcoxon một phía + Holm ở ít nhất một scaler thì kết luận 'HA≈Ord2' chỉ đúng dưới quantile. Xem docs/design/stage9_exp0024_0027_tmlr.md (ADR-0027)."
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [b2_wdbc, b2_diabetes, b2_segment, b2_page_blocks, b2_waveform_5000, b2_spambase, b2_wall_robot_navigation, b2_satimage, b2_pendigits, b2_magictelescope]
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0024.sh"
+compute:
+  where: "local CPU (40 core)"
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: "TOST HA vs Ord2 (0.5 điểm), sạch và nhiễu 0.1, hai scaler, Holm 4"
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0024
+conclusion: "Quy tắc c (chưa kết luận). Sạch: tương đương ±0.5 ở cả Min-Max (p Holm 0.004) và Robust (0.041). Nhiễu σ=0.1: không chứng minh được (p Holm 0.46 và 0.23; chênh tối đa theo tập 3.5 và 2.5 điểm). HA không vượt Ord2 ở cấu hình nào. Uniform nhiễu hơn HA 2.2-2.4 điểm. Xem README, ADR-0028."

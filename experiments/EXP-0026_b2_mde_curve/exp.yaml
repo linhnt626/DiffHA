@@ -1,0 +1,23 @@
+id: "EXP-0026"
+title: "b2_mde_curve"
+hypothesis: "H2.2"        # H1.. trong research-state.yaml
+status: finished
+created: "2026-12-20"
+supersedes: null                    # EXP trước đó mà thí nghiệm này thay thế
+question: "Audit (Wilcoxon qua 10 tập, Holm) phát hiện từ khoảng cách mốc RMS nào giữa HA và Ord2, và tương ứng chênh accuracy bao nhiêu?"
+falsification: "Không mức nào qua Holm thì MDE > 0.08 RMS. Xem docs/design/stage9_exp0024_0027_tmlr.md (ADR-0027)."
+config: configs/base.yaml           # cấu hình gốc (mỗi run snapshot lại)
+data:
+  datasets: [synth_b2v3]
+code:
+  commit: ""                        # git commit lúc chạy
+  entrypoint: "scripts/run_exp0026.sh"
+compute:
+  where: "local CPU (40 core)"
+  queue: ""                         # sharedgpu | sharedgpu2
+  job_ids: []
+seeds: [0, 1, 2]
+metrics:
+  primary: "HA - Ord2 accuracy sạch theo 4 mức RMS 0.02-0.08, Wilcoxon một phía, Holm 4"
+storage: ""                         # nơi để checkpoint/log lớn, vd /gpfs0/users/$USER/<project>/EXP-0026
+conclusion: "Cả 4 mức hợp lệ và qua Holm (p 0.004). MDE = 0.02 RMS, tương ứng +0.21 điểm accuracy (CI 0.16-0.27); +0.63, +0.97, +9.6 điểm ở 0.04, 0.06, 0.08. Mức 0.02: 10/10 tập nghiêng về HA, 6/10 tập tự phát hiện. Một đặc trưng thông tin, một chân lý họ HA. Xem README, ADR-0028."
